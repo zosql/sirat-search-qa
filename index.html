@@ -490,7 +490,7 @@ function sync(){
  total.textContent=valid?fmt(neg[a].price+bg[b].price):'₹0';
  if(!valid){error.textContent='Select at least one service to enquire.';link.removeAttribute('href');link.setAttribute('aria-disabled','true');link.tabIndex=-1;link.dataset.baseText='';delete link.dataset.packageCode;return false;}
  error.textContent='';link.removeAttribute('aria-disabled');link.tabIndex=0;
- const parts=['Hi, I am interested in Service 09: Offer Negotiation & Company Background Check.'];
+ const parts=['Hi Zoyeb, I am interested in Service 09: Offer Negotiation & Company Background Check.'];
  if(a>0)parts.push(neg[a].name+': '+fmt(neg[a].price));
  if(b>0)parts.push(bg[b].name+': '+fmt(bg[b].price));
  parts.push('Total: '+fmt(neg[a].price+bg[b].price),'Please share the next steps.');
