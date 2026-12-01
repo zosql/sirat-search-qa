@@ -1023,7 +1023,38 @@ q('[data-amount]').forEach(b=>b.addEventListener('click',()=>{if(qrObserver){qrO
 let errorCount=0;function tech(category){if(errorCount++<10)event('technical_error',{error_category:category})}
 addEventListener('error',e=>tech(e.target===window||e.target===document?'script_error':'resource_load_error'),true);addEventListener('unhandledrejection',()=>tech('unhandled_rejection'));
 addEventListener('load',()=>{setTimeout(()=>{const n=performance.getEntriesByType('navigation')[0];if(n)event('page_performance',{dom_ready_ms:Math.round(n.domContentLoadedEventEnd),load_ms:Math.round(n.loadEventEnd),ttfb_ms:Math.round(n.responseStart)})},0)},{once:true});
-if(preview||test){event('page_view',{page_location:safePath()});const box=document.createElement('details');box.style.cssText='position:fixed;bottom:10px;right:10px;max-width:min(340px,90vw);background:#fffefa;color:#142924;padding:10px;border:1px solid #245d48;border-radius:8px;z-index:101;box-shadow:0 4px 20px #0002';const sum=document.createElement('summary');sum.textContent='QA event log (local only)';box.append(sum);const p=document.createElement('p');p.textContent='No events from this page are sent to production GA4.';box.append(p);const b=document.createElement('button');b.type='button';b.className='btn green';b.textContent='Download QA event log';b.onclick=()=>{flushEngagement();const url=URL.createObjectURL(new Blob([JSON.stringify(events,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='Sirat_QA_Events.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};box.append(b);document.body.append(box)}
+if(preview||test){
+ event('page_view',{page_location:safePath()});
+ const box=document.createElement('details');box.id='qa-event-viewer';
+ box.style.cssText='position:fixed;bottom:10px;right:10px;box-sizing:border-box;width:min(440px,calc(100vw - 20px));max-height:calc(100dvh - 100px);overflow:auto;overscroll-behavior:contain;background:#fffefa;color:#142924;padding:12px;border:1px solid #245d48;border-radius:8px;z-index:101;box-shadow:0 4px 20px #0002;font-size:13px';
+ const sum=document.createElement('summary');box.append(sum);
+ const p=document.createElement('p');p.style.margin='8px 0';p.textContent='Local test events only. No events from this page are sent to production GA4. Newest events first. Keep this tab open.';box.append(p);
+ const label=document.createElement('label');label.textContent='Filter event names';label.htmlFor='qa-event-filter';label.style.display='block';box.append(label);
+ const filter=document.createElement('input');filter.id='qa-event-filter';filter.type='search';filter.placeholder='e.g. service_enquiry_clicked';filter.autocomplete='off';filter.style.cssText='display:block;width:100%;box-sizing:border-box;margin:5px 0 8px;padding:7px;border:1px solid #b9cdbd;border-radius:5px;font-size:13px';box.append(filter);
+ const status=document.createElement('p');status.style.cssText='font-size:12px;margin:6px 0;color:#245d48';box.append(status);
+ const list=document.createElement('div');list.style.cssText='max-height:min(42vh,320px);overflow:auto;overscroll-behavior:contain;border:1px solid #d6e3d8;border-radius:5px;background:#f8f7f1;padding:8px';box.append(list);
+ const b=document.createElement('button');b.type='button';b.className='btn green';b.style.marginTop='8px';b.textContent='Download full QA event log';b.onclick=()=>{flushEngagement();const url=URL.createObjectURL(new Blob([JSON.stringify(events,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='Sirat_QA_Events.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};box.append(b);
+ let lastCount=-1,lastFilter=null;
+ function renderQAEvents(force=false){
+  const count=events.length;sum.textContent='QA event log (local only) · '+count+' event'+(count===1?'':'s');
+  if(!box.open&&!force)return;
+  const term=filter.value.trim().toLowerCase();
+  if(!force&&count===lastCount&&term===lastFilter)return;
+  lastCount=count;lastFilter=term;
+  const matches=events.filter(e=>String(e.name||'').toLowerCase().includes(term));
+  status.textContent=matches.length+' matching / '+count+' total · showing latest '+Math.min(matches.length,50);
+  const frag=document.createDocumentFragment();
+  for(const e of matches.slice(-50).reverse()){
+   const item=document.createElement('div');item.style.cssText='padding:7px 0;border-bottom:1px solid #d6e3d8';
+   const name=document.createElement('strong');name.textContent=e.name;item.append(name);
+   const details=document.createElement('pre');details.style.cssText='white-space:pre-wrap;overflow-wrap:anywhere;font-size:11px;margin:4px 0 0;line-height:1.45';details.textContent=JSON.stringify(Object.fromEntries(Object.entries(e).filter(([k])=>k!=='name')),null,2);item.append(details);frag.append(item);
+  }
+  if(!matches.length){const empty=document.createElement('p');empty.textContent='No matching events yet.';frag.append(empty)}
+  list.replaceChildren(frag);
+ }
+ filter.addEventListener('input',()=>renderQAEvents(true));box.addEventListener('toggle',()=>{if(box.open)renderQAEvents(true)});
+ document.body.append(box);renderQAEvents(true);setInterval(renderQAEvents,750);
+}
 </script><script>(function(){
 const triggers=[...document.querySelectorAll('.feature-info[data-note-ref]')];
 if(!triggers.length)return;
