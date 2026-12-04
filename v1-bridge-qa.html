@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- RC1: no analytics loader until explicit consent -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JibikaLinks</title>
+
+  <style>
+    
+    .jl-service-strip { box-sizing: border-box; min-height: 48px; background: #f3f7f5; color: #143c37; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 14px; font: 13px/1.35 system-ui, -apple-system, sans-serif; border-bottom: 1px solid #d9e8e2; }
+    .jl-service-strip span { flex: 1; }
+    .jl-service-cta { color: #ffffff; background: #145c4d; padding: 8px 12px; border-radius: 7px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+    .jl-service-cta:focus-visible { outline: 3px solid #eaab42; outline-offset: 2px; }
+    @media (max-width: 420px) { .jl-service-strip { font-size: 11px; padding: 6px 8px; } .jl-service-cta { padding: 8px; font-size: 11px; } }
+html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    body { display:flex; flex-direction:column; }
+    .jl-service-strip { flex-shrink:0; }
+    #jl-consent { padding:10px 14px; background:#f3f7f5; color:#143c37; font:14px/1.45 system-ui,sans-serif; flex-shrink:0; }
+    #jl-consent button,#jl-preferences { font:inherit; padding:8px 12px; border:1px solid #145c4d; border-radius:6px; background:white; color:#143c37; cursor:pointer; }
+    #jl-consent button:focus-visible,#jl-preferences:focus-visible { outline:3px solid #eaab42; }
+    #jl-diagnostics { white-space:pre-wrap; max-height:150px; overflow:auto; font:12px monospace; }
+    iframe {
+      width: 100%;
+      flex:1; min-height:0; height:auto;
+      border: 0;
+      display: block;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="jl-service-strip" role="region" aria-label="Personalised job-search support">
+    <span>Free job searches. Need help tailored to your profile?</span>
+    <a class="jl-service-cta" id="jl-service-enquiry" target="_blank" rel="noopener noreferrer" href="https://wa.me/919321234719">Ask on WhatsApp</a>
+    <button id="jl-preferences" type="button" aria-expanded="true" aria-controls="jl-consent">Analytics</button>
+  </div>
+  <section id="jl-consent" aria-label="Optional analytics"><p>Help improve JibikaLinks with optional usage analytics. Search is free and works without tracking. Only catalogue-matched job titles are shared with analytics; custom title text is not shared. Advertising consent remains off.</p><button id="jl-allow" type="button">Allow analytics</button> <button id="jl-decline" type="button">Decline analytics</button><p id="jl-consent-status" role="status">Analytics off until you choose.</p><button id="jl-download" type="button">Download bridge diagnostics</button><pre id="jl-diagnostics">[]</pre></section>
+
+  <iframe
+    id="jl-app"
+    referrerpolicy="no-referrer"
+    title="JibikaLinks"
+    allow="clipboard-write">
+  </iframe>
+
+  <script>
+
+// Shared bounded event contract. Never copy arbitrary payload keys or raw URLs.
+const JL_EVENTS=new Set(['job_search_generated','location_selected','search_avenue_clicked','job_title_selected','video_embed_opened','video_started','video_progress','video_completed','video_error','video_external_clicked','video_embed_unavailable','linkedin_post_opened','linkedin_recommendation_clicked','post_tutorial_clicked','marketing_content_interacted','service_enquiry_clicked','support_clicked','tool_clicked','catalogue_feedback_clicked','contact_link_clicked']);
+const JL_ENUM={
+  avenue:['company','ats1','ats2','ats3','ats4','hiringPosts','remote','freelance','recruiter','hiringManager'],
+  job_title_match:['suggestion_match','custom_or_unmatched'],
+  destination:['','whatsapp','email','email_copy','compare','search_brief','sirat_support','v2','dashboard','linkedin_feed','linkedin_profile','linkedin_company','linkedin_services','youtube','sirat_search_website'],
+  package_code:['','05_1','05_2'],service_code:['svc_05'],
+  cta_placement:['paid','recommend','support','feedback','about','footer','interface_navigation','page','site_header'],
+  content_code:['collaborative_post','recommendation'],action_code:['copy_clicked','download_clicked'],
+  target_code:['feed','founder','services','sirat_search','jibikalinks'],
+  contact_channel:['whatsapp','email','linkedin','website'],
+  feedback_type:['missing_location'],feedback_action:['open_draft','copy_draft'],
+  tool_version:['v1'],video_id:['xQvsrq1Fp90','toIU-L3h5xQ','iPyMssT4Mfo'],
+  error_category:['local_file_preview','player_2','player_5','player_100','player_101','player_150','player_153','player_other'],
+  utm_source:['jibikalinks'],utm_medium:['referral'],utm_campaign:['voluntary_support']
+};
+function jlSafeText(v){
+  if(typeof v!=='string'||v.length>100)return false;
+  const t=v.normalize('NFKC').replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF]/g,'');
+  return !/[@\u0000-\u001f]|https?:\/\/|www\.|mailto:|tel:|\b(?:linkedin\.com|wa\.me|[a-z0-9-]+\.(?:com|org|net|in|co|io|dev|me|edu|gov)(?:[/?#]|\b))|(?:\+?\d[\s().-]*){7,}/i.test(t);
+}
+function jlSanitize(name,p){
+  if(!JL_EVENTS.has(name)||!p||typeof p!=='object'||Array.isArray(p))return null;
+  const o={};
+  for(const [k,values] of Object.entries(JL_ENUM))if(values.includes(p[k]))o[k]=p[k];
+  for(const k of ['job_title_present','job_title_redacted','copy_success'])if(typeof p[k]==='boolean')o[k]=p[k];
+  for(const k of ['selected_country','selected_state','selected_city','selected_cluster','selected_function'])if(jlSafeText(p[k]))o[k]=p[k];
+  // Only catalogue-matched titles cross the frame. Unmatched text stays out of external analytics.
+  if(p.job_title_match==='suggestion_match'&&p.job_title_redacted===false&&jlSafeText(p.job_title)&&p.job_title)o.job_title=p.job_title;
+  else if(p.job_title_present===true)o.job_title_redacted=true;
+  if(Number.isInteger(p.route_count)&&p.route_count>=0&&p.route_count<=10)o.route_count=p.route_count;
+  if([25,50,75,90].includes(p.video_percent))o.video_percent=p.video_percent;
+  if(Number.isInteger(p.video_duration_seconds)&&p.video_duration_seconds>0&&p.video_duration_seconds<=86400)o.video_duration_seconds=p.video_duration_seconds;
+  // GA event metadata is supplied by the trusted receiver, not by the sender.
+  return o;
+}
+
+const JL_QA_WRAPPER=true;
+const JL_APP_URL='https://script.google.com/macros/s/AKfycbwsmnMqCGf2nVTwIoAC0JUONlBNcDdVfy9jM29bKvnS54Y0Z8gfSPhWIbjaYsJLp2vf/exec';
+const JL_CANONICAL='https://zosql.github.io/jibikalinks/';
+const JL_MEASUREMENT='G-JBKMR3W9M5';
+const JL_PROTOCOL='jl-v1-bridge-1';
+const here=new URL(location.href);
+const jlCorrectPath=location.origin==='https://zosql.github.io'&&(here.pathname==='/sirat-search-qa/v1-bridge-qa.html');
+const jlTest=JL_QA_WRAPPER||here.searchParams.has('jl_test')||!jlCorrectPath;
+const jlNonce=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');
+const frame=document.getElementById('jl-app'),panel=document.getElementById('jl-consent'),status=document.getElementById('jl-consent-status'),prefs=document.getElementById('jl-preferences');
+const preferenceKey='jl_v1_wrapper_analytics_rc1';
+let allowed=false,gaLoaded=false,pageSent=false,peer=null,lastSeq=0;
+const diagnostic=[];
+function note(row){if(!jlTest)return;diagnostic.push(row);if(diagnostic.length>500)diagnostic.shift();const pre=document.getElementById('jl-diagnostics');if(pre)pre.textContent=JSON.stringify(diagnostic.slice(-20),null,2);}
+function allowedFrameOrigin(value){
+  try{const u=new URL(value);return u.protocol==='https:'&&u.port===''&&(u.hostname==='script.google.com'||u.hostname==='script.googleusercontent.com'||/^[a-z0-9-]+-script\.googleusercontent\.com$/.test(u.hostname));}catch{return false}
+}
+function insideFrame(source){
+  try{let w=source;for(let i=0;i<8&&w;i++){if(w===frame.contentWindow)return true;const p=w.parent;if(p===w)return false;w=p;} }catch{}return false;
+}
+function sendState(){if(peer)try{peer.source.postMessage({protocol:JL_PROTOCOL,kind:'state',nonce:jlNonce,allow:allowed,test:jlTest},peer.origin)}catch{}}
+function showPrefs(open){panel.hidden=!open;prefs.setAttribute('aria-expanded',String(open))}
+function baseMeta(){return {page_id:'jibikalinks_v1',app_version:'v1',source_code:'JL-V1',event_schema_version:'2',test_mode:jlTest?'qa':'normal'}}
+function canonicalLocation(){
+  const u=new URL(JL_CANONICAL);
+  const values={utm_source:['jibikalinks','sirat_search','linkedin','google'],utm_medium:['referral','social','organic','email'],utm_campaign:['magic_links','voluntary_support','collaborative_post']};
+  for(const [k,vs] of Object.entries(values)){const v=here.searchParams.get(k);if(vs.includes(v))u.searchParams.set(k,v);}
+  return u.href;
+}
+function safeReferrer(){try{const u=new URL(document.referrer);return ['https:','http:'].includes(u.protocol)?u.origin+'/':'';}catch{return ''}}
+function emit(name,p={}){
+  if(!allowed)return;
+  const payload={...p,...baseMeta()};
+  if(jlTest){note({name,params:payload});return;}
+  if(gaLoaded)window.gtag('event',name,{...payload,send_to:JL_MEASUREMENT,page_location:canonicalLocation(),page_referrer:safeReferrer()});
+}
+function startGA(){
+  if(jlTest||!allowed||gaLoaded)return;
+  // Sanitize the real page URL before any tag can read it. Fail closed if history update fails.
+  try{history.replaceState(history.state,'',canonicalLocation());}catch{allowed=false;status.textContent='Analytics unavailable; search still works.';return;}
+  window['ga-disable-'+JL_MEASUREMENT]=false;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments)};
+  window.gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+  window.gtag('js',new Date());
+  window.gtag('config',JL_MEASUREMENT,{send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,page_location:canonicalLocation(),page_referrer:safeReferrer()});
+  gaLoaded=true;
+  const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id='+JL_MEASUREMENT;document.head.appendChild(script);
+}
+function choose(on){
+  allowed=on;
+  // QA never writes production preference storage and never loads GA.
+  if(!jlTest)try{sessionStorage.setItem(preferenceKey,on?'allow':'deny')}catch{}
+  if(on){startGA();if(allowed&&!pageSent){pageSent=true;emit('page_view');}status.textContent=allowed?'Optional analytics allowed.':'Analytics unavailable.';}
+  else{status.textContent='Optional analytics off.';if(!jlTest)window['ga-disable-'+JL_MEASUREMENT]=true;}
+  note({diagnostic:'consent',allow:allowed});sendState();showPrefs(false);
+  // Once a real tag has loaded, reload on withdrawal to remove it from the document.
+  // Already dispatched requests cannot be undone.
+  if(!on&&gaLoaded)location.reload();
+}
+window.addEventListener('message',e=>{
+  const m=e.data;
+  if(!m||m.protocol!==JL_PROTOCOL||m.nonce!==jlNonce||m.test!==jlTest||!allowedFrameOrigin(e.origin)||!insideFrame(e.source))return;
+  if(m.kind==='hello'){
+    if(peer&&(peer.source!==e.source||peer.origin!==e.origin))return;
+    if(!peer){peer={source:e.source,origin:e.origin};note({diagnostic:'bridge_connected',origin:e.origin});}
+    sendState();return;
+  }
+  if(!peer||peer.source!==e.source||peer.origin!==e.origin)return;
+  if(m.kind==='preferences'){showPrefs(true);return;}
+  if(m.kind!=='event'||!allowed||!Number.isSafeInteger(m.seq)||m.seq<=lastSeq)return;
+  const p=jlSanitize(m.name,m.params);if(!p)return;
+  lastSeq=m.seq;emit(m.name,p);
+});
+document.getElementById('jl-allow').addEventListener('click',()=>choose(true));
+document.getElementById('jl-decline').addEventListener('click',()=>choose(false));
+prefs.addEventListener('click',()=>showPrefs(panel.hidden));
+const link=document.getElementById('jl-service-enquiry');
+link.href='https://wa.me/919321234719?text='+encodeURIComponent('Hello, I came from JibikaLinks (JL-V1). I would like personalised job-search support.');
+link.addEventListener('click',()=>emit('service_enquiry_clicked',{cta_placement:'site_header',destination:'whatsapp'}));
+const dl=document.getElementById('jl-download');if(dl)dl.addEventListener('click',()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(diagnostic,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=u;a.download='JibikaLinks_V1_RC1_Bridge_Diagnostics.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);});
+// Keep production tag disabled until the user has opted in. No test-mode storage reads.
+if(!jlTest){window['ga-disable-'+JL_MEASUREMENT]=true;try{const v=sessionStorage.getItem(preferenceKey);if(v==='allow')choose(true);else if(v==='deny')choose(false);}catch{}}
+const u=new URL(JL_APP_URL);u.searchParams.set('jl_bridge',jlNonce);if(jlTest)u.searchParams.set('jl_test','1');frame.src=u.href;
+  </script>
+</body>
+</html>
