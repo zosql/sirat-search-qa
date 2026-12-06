@@ -11,14 +11,14 @@
 *{box-sizing:border-box}html,body{margin:0;height:100%;font:16px/1.5 system-ui,sans-serif;color:#142924;background:#F8F7F1}body{display:flex;flex-direction:column}header{padding:8px 16px;background:#102923;color:#fffefa;display:flex;align-items:center;gap:12px;flex-wrap:wrap}header strong{margin-right:auto}header a{color:#E2C18B}main{width:min(640px,calc(100% - 32px));margin:24px auto;padding:24px;border:1px solid #DFE5DD;border-radius:16px;background:#FFFEFA}label,input,button{display:block}input{width:100%;min-height:44px;padding:10px;border:1px solid #53655D;border-radius:8px;font:inherit}button{border:0;border-radius:8px;min-height:44px;padding:8px 16px;background:#245D48;color:white;font:inherit;cursor:pointer;margin-top:12px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #BD8D36;outline-offset:3px}header button{margin:0;background:#E2C18B;color:#102923}iframe{flex:1;min-height:0;width:100%;border:0}#message{color:#833D24}[hidden]{display:none!important}
 </style></head><body>
 <header><strong>JibikaLinks · Direct Job Search · QA only</strong><a href="../job-title-explorer/">Other QA tool</a><a href="../#free-tools">Sirat Search QA</a><a id="direct" hidden target="_blank" rel="noopener noreferrer">Open test app directly ↗</a><button id="reset" type="button" hidden>Clear QA URL</button></header>
-<main id="setup"><h1>Direct Job Search</h1><p>Paste the approved editor-only Apps Script test URL. It is stored only in this browser, not published in the repository. No wrapper analytics are sent.</p><form id="config"><label for="endpoint">QA test deployment URL</label><input id="endpoint" type="url" autocomplete="off" spellcheck="false" required placeholder="https://script.google.com/macros/s/…/dev"><button type="submit">Load QA application</button></form><p id="message" role="status" aria-live="polite"></p><p>Use the browser profile signed in to the QA project. If Google blocks the iframe, open the test app directly using the header link.</p></main>
+<main id="setup"><h1>Direct Job Search</h1><p>Paste the approved owner-restricted Apps Script QA URL. It is stored only in this browser, not published in the repository. No wrapper analytics are sent.</p><form id="config"><label for="endpoint">QA test deployment URL</label><input id="endpoint" type="url" autocomplete="off" spellcheck="false" required placeholder="https://script.google.com/macros/s/…/exec"><button type="submit">Load QA application</button></form><p id="message" role="status" aria-live="polite"></p><p>Use the browser profile signed in to the QA project. If Google blocks the iframe, open the test app directly using the header link.</p></main>
 <script>
 "use strict";
-const KEY="sirat_qa_canonical_direct-job-search_v1", HASH="4a9c62b2ae73d699c093b9e81b30ec79b780dd47a5c6f37cf02c0a187bd2b8f8";
+const KEY="sirat_qa_canonical_direct-job-search_v2", HASH="a5dccb547cea7949f3f3e709fdb15797ae90a5f888c8d66fdd3203774ccdb558";
 const byId=id=>document.getElementById(id);
 let generation=0;
 async function accepted(value){
- if(!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/dev$/.test(value))return false;
+ if(!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(value))return false;
  if(!globalThis.crypto?.subtle)return false;
  const bytes=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(value));
  return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,"0")).join("")===HASH;
