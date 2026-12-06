@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; frame-src https://script.google.com https://*.googleusercontent.com; base-uri 'none'; form-action 'none'">
+<title>JibikaLinks | Job Title Explorer (QA)</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;font:16px/1.5 system-ui,sans-serif;color:#142924;background:#F8F7F1}body{display:flex;flex-direction:column}header{padding:8px 16px;background:#102923;color:#fffefa;display:flex;align-items:center;gap:12px;flex-wrap:wrap}header strong{margin-right:auto}header a{color:#E2C18B}main{width:min(640px,calc(100% - 32px));margin:24px auto;padding:24px;border:1px solid #DFE5DD;border-radius:16px;background:#FFFEFA}label,input,button{display:block}input{width:100%;min-height:44px;padding:10px;border:1px solid #53655D;border-radius:8px;font:inherit}button{border:0;border-radius:8px;min-height:44px;padding:8px 16px;background:#245D48;color:white;font:inherit;cursor:pointer;margin-top:12px}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #BD8D36;outline-offset:3px}header button{margin:0;background:#E2C18B;color:#102923}iframe{flex:1;min-height:0;width:100%;border:0}#message{color:#833D24}[hidden]{display:none!important}
+</style></head><body>
+<header><strong>JibikaLinks · Job Title Explorer · QA only</strong><a href="../direct-job-search/">Other QA tool</a><a href="../#free-tools">Sirat Search QA</a><a id="direct" hidden target="_blank" rel="noopener noreferrer">Open test app directly ↗</a><button id="reset" type="button" hidden>Clear QA URL</button></header>
+<main id="setup"><h1>Job Title Explorer</h1><p>Paste the approved editor-only Apps Script test URL. It is stored only in this browser, not published in the repository. No wrapper analytics are sent.</p><form id="config"><label for="endpoint">QA test deployment URL</label><input id="endpoint" type="url" autocomplete="off" spellcheck="false" required placeholder="https://script.google.com/macros/s/…/dev"><button type="submit">Load QA application</button></form><p id="message" role="status" aria-live="polite"></p><p>Use the browser profile signed in to the QA project. If Google blocks the iframe, open the test app directly using the header link.</p></main>
+<script>
+"use strict";
+const KEY="sirat_qa_canonical_job-title-explorer_v1", HASH="6cac415abd59d3df2674af2bbb623c6fead2447e199e87c377bdf9f0448ad35e";
+const byId=id=>document.getElementById(id);
+let generation=0;
+async function accepted(value){
+ if(!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/dev$/.test(value))return false;
+ if(!globalThis.crypto?.subtle)return false;
+ const bytes=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(value));
+ return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,"0")).join("")===HASH;
+}
+async function activate(value){
+ const attempt=++generation;
+ let ok=false;try{ok=await accepted(value);}catch(e){}
+ if(attempt!==generation)return;
+ if(!ok){byId("message").textContent="This is not the approved Job Title Explorer QA test endpoint. No application loaded.";return;}
+ try{localStorage.setItem(KEY,value);}catch(e){}
+ const frame=document.createElement("iframe");frame.id="qa-frame";frame.title="JibikaLinks | Job Title Explorer (QA)";frame.allow="clipboard-write";frame.referrerPolicy="no-referrer";frame.src=value;
+ document.getElementById("qa-frame")?.remove();document.body.append(frame);byId("setup").hidden=true;
+ byId("direct").href=value;byId("direct").hidden=false;byId("reset").hidden=false;
+}
+byId("config").addEventListener("submit",e=>{e.preventDefault();activate(byId("endpoint").value.trim());});
+byId("reset").addEventListener("click",()=>{generation++;try{localStorage.removeItem(KEY);}catch(e){}byId("qa-frame")?.remove();byId("direct").removeAttribute("href");byId("direct").hidden=true;byId("reset").hidden=true;byId("setup").hidden=false;byId("endpoint").value="";byId("message").textContent="QA URL cleared.";});
+try{const saved=localStorage.getItem(KEY);if(saved)activate(saved);}catch(e){}
+</script></body></html>
