@@ -1,6 +1,4 @@
-/* QA-only fixture. No private evidence IDs, customer claims or personal data.
-   Slots follow the existing revised shortlist. Replace only with explicitly cleared content
-   in a separately approved release. This fixture must never be promoted to production. */
+/* QA fixtures: no customer content. Test category labels are synthetic. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -11,14 +9,18 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Testimonial",
+        "qaOnly": true
       },
       {
         "slot": 2,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Referral",
+        "qaOnly": true
       }
     ]
   },
@@ -31,35 +33,45 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Referral",
+        "qaOnly": true
       },
       {
         "slot": 2,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Success story",
+        "qaOnly": true
       },
       {
         "slot": 3,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Testimonial",
+        "qaOnly": true
       },
       {
         "slot": 4,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Referral",
+        "qaOnly": true
       },
       {
         "slot": 5,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Success story",
+        "qaOnly": true
       }
     ]
   },
@@ -72,14 +84,18 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Success story",
+        "qaOnly": true
       },
       {
         "slot": 2,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Testimonial",
+        "qaOnly": true
       }
     ]
   },
@@ -92,14 +108,18 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Testimonial",
+        "qaOnly": true
       },
       {
         "slot": 2,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Referral",
+        "qaOnly": true
       }
     ]
   },
@@ -112,7 +132,9 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Referral",
+        "qaOnly": true
       }
     ]
   },
@@ -125,14 +147,18 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Success story",
+        "qaOnly": true
       },
       {
         "slot": 2,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Testimonial",
+        "qaOnly": true
       }
     ]
   },
@@ -145,21 +171,27 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Testimonial",
+        "qaOnly": true
       },
       {
         "slot": 2,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Referral",
+        "qaOnly": true
       },
       {
         "slot": 3,
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Success story",
+        "qaOnly": true
       }
     ]
   },
@@ -172,7 +204,9 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Referral",
+        "qaOnly": true
       }
     ]
   },
@@ -185,7 +219,9 @@ window.SS_TESTIMONIAL_QA = [
         "status": "pending_clearance",
         "text": null,
         "attribution": null,
-        "sourceUrl": null
+        "sourceUrl": null,
+        "type": "Success story",
+        "qaOnly": true
       }
     ]
   }
