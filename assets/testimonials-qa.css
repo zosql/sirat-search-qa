@@ -89,3 +89,23 @@
 .ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-prev:disabled,.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-next:disabled{opacity:.3}
 .ss-t-inline .ss-t-dots{grid-column:1/-1}
 }
+
+/* Visual evidence gallery, QA. Uncropped original aspect ratios; no visible transcripts. */
+.ss-t-page .ss-t-gallery-hero{background:#102923;color:#fffefa;border-radius:16px;padding:clamp(24px,5vw,48px);margin-bottom:24px}
+.ss-t-page .ss-t-gallery-hero .ss-t-tag{color:#e2c18b;margin:0 0 8px;letter-spacing:.04em}
+.ss-t-page .ss-t-gallery-hero h1{color:#fffefa;margin:0 0 10px}
+.ss-t-page .ss-t-gallery-hero .ss-t-lead{color:#d5e2d8;margin:0}
+.ss-t-page .ss-t-gallery-start{scroll-margin-top:100px}
+.ss-t-page #ss-t-feed{columns:3;column-gap:16px}
+.ss-t-page .ss-t-gallery-card{display:inline-block;width:100%;break-inside:avoid;vertical-align:top;background:#fffefa;border:1px solid #dfe5dd;border-radius:12px;padding:10px;margin:0 0 16px;min-width:0}
+.ss-t-page .ss-t-gallery-image{display:block;width:100%;border:0;border-radius:7px;padding:0;background:#edf3ee;cursor:zoom-in;overflow:hidden}
+.ss-t-page .ss-t-gallery-image img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;border-radius:7px}
+.ss-t-page .ss-t-gallery-copy{padding:10px 4px 2px}
+.ss-t-page .ss-t-gallery-copy h2{font:600 .9375rem/1.4 Inter,system-ui,sans-serif;color:#142924;margin:0 0 6px;overflow-wrap:anywhere}
+.ss-t-page .ss-t-gallery-meta{font:400 .75rem/1.5 Inter,system-ui,sans-serif;color:#53655d;margin:0 0 8px}
+.ss-t-page .ss-t-gallery-services{display:flex;flex-wrap:wrap;gap:4px 8px}
+.ss-t-page .ss-t-gallery-service{display:inline-flex;align-items:center;min-height:44px;font:600 .75rem/1.4 Inter,system-ui,sans-serif;color:#245d48;text-decoration:none}
+.ss-t-page .ss-t-gallery-service:hover{text-decoration:underline}
+.ss-t-page .ss-t-sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+@media(max-width:960px){.ss-t-page #ss-t-feed{columns:2}}
+@media(max-width:600px){.ss-t-page #ss-t-feed{columns:1}.ss-t-page .ss-t-gallery-hero{border-radius:12px;padding:24px 20px}}
