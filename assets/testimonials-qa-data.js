@@ -1,4 +1,4 @@
-/* Owner-approved CV featured evidence and additional QA-reviewed page evidence; other services retain synthetic fixtures. */
+/* CV and Job Search Strategy evidence in QA; other services retain labelled synthetic fixtures. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -6,21 +6,87 @@ window.SS_TESTIMONIAL_QA = [
     "items": [
       {
         "slot": 1,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/strategy-01.png",
+        "title": "Strategic guidance on roles, companies and skills",
         "type": "Testimonial",
-        "qaOnly": true
+        "source": "LinkedIn Services review",
+        "date": "21 September 2026",
+        "width": 1912,
+        "height": 774,
+        "text": "Zoyeb was a huge help during my job search. He completely revamped my resume, sharpening it to highlight my HRMS implementation and stakeholder management experience. His interview coaching gave me real confidence and structure in how I told my story. Most valuable was his strategic guidance helping me prioritize the right roles and companies, and pushing me to keep my skills aligned with market demands. Practical, honest, and genuinely invested in my success."
       },
       {
         "slot": 2,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
-        "type": "Referral",
-        "qaOnly": true
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/strategy-02.png",
+        "title": "Job application and networking guidance",
+        "type": "Success story",
+        "source": "LinkedIn recommendation",
+        "date": "31 August 2025",
+        "width": 1978,
+        "height": 544,
+        "text": "Zoyeb’s advice was prompt and insightful; his recommendations made an immediate difference in how I approached job applications and networking.\n\nHis feedback was prompt and focused, and the actionable suggestions on my profile and approach resulted in a boost in recruiter responses and interview opportunities.\n\nI highly recommend Zoyeb for anyone seeking clear, effective support in their job search"
+      },
+      {
+        "slot": 3,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-03.jpeg",
+        "title": "Structured job search action plan",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 966,
+        "height": 1046,
+        "text": "Things on my to-do\n1. Use SearchBrief for Structure\n2. Apply based on the above Structure (Leverage connections etc)\n3. Rehearse Scripts / AI Tools to Practice Interviews\n3. Look into STAR Framework\n\nAppreciate your help 🖤 if things go well I'd definitely love to help you out in return as well\n\nFor sure, sending a couple folks right your way"
+      },
+      {
+        "slot": 4,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-04.jpeg",
+        "title": "Free job search guidance",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 691,
+        "height": 1536,
+        "crop": [
+          0,
+          0.6,
+          1,
+          0.29
+        ],
+        "text": "Woww\n\nThank you so much for such a detailed guidance"
+      },
+      {
+        "slot": 5,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-05.jpeg",
+        "title": "Daily application and networking guidance",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 800,
+        "height": 1612,
+        "text": "Thanks for your suggestion I am doing that\n\nSure"
+      },
+      {
+        "slot": 6,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-06.jpeg",
+        "title": "AI-assisted job search guidance",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 740,
+        "height": 1536,
+        "text": "I have started using Claude for search\n\nI might do and check it properly after work\n\nThank you so much for guidance"
       }
     ]
   },
