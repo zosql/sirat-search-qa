@@ -1,4 +1,4 @@
-/* CV, Job Search Strategy, LinkedIn, Job Discovery Ecosystem and Magic Links evidence in QA; other services retain labelled synthetic fixtures. */
+/* CV, Job Search Strategy, LinkedIn, Job Discovery Ecosystem, Magic Links and Ghost Applying evidence in QA; other services retain labelled synthetic fixtures. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -534,21 +534,30 @@ window.SS_TESTIMONIAL_QA = [
     "items": [
       {
         "slot": 1,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
-        "type": "Success story",
-        "qaOnly": true
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-12.png",
+        "title": "140+ customised applications within historical reverse recruiting",
+        "type": "Testimonial",
+        "source": "LinkedIn recommendation",
+        "date": "3 December 2026",
+        "width": 1964,
+        "height": 1518,
+        "text": "I'm so glad I reached out to Zoyeb. I was working a demanding full-time consulting job and had very little time or energy left for a proper job search. Over six months, he took on the heavy lifting and turned an overwhelming process into something I could actually manage.\n\nLinkedIn and profile: He built my LinkedIn profile from scratch, down to guidance on the photo and banner, and repositioned it around the work I had actually done.\n\nMapping and connections: He mapped 340+ companies into a job-search ecosystem, subscribed to and followed them for job alerts, and added 1,000+ connections with recruiters and hiring managers in my field.\n\nJob Applications: He researched and added 400+ job links, and sent 140+ best-fit applications on my behalf. Each one had a customised CV, complete ATS form filling, and email and LinkedIn templates for the relevant hiring panel. This alone saved me countless evenings and weekends.\n\nInterview preparation: Across 25+ preparation activities, he researched every company, its interviewers, industry, competitors and products, and prepared a detailed workbook for each round, right up to advanced rounds. His mock calls and live answer-script practice taught me how to deliver my answers with confidence. Even when the domain was new to me, I walked in feeling ready.\n\nNegotiation and offers: He guided me through salary conversations and helped me think through offers clearly, so I could choose based on what I actually wanted.\n\nThanks to his work, I cleared multiple rounds and finally landed multiple offers and cherry picked the role I wanted.\n\nWhat I value most is that he treated my search as seriously as I did. He kept things moving even on weeks when I had nothing left to give. I couldn't have reached where I am today without his help and guidance, and I'm genuinely grateful.",
+        "featured": true
       },
       {
         "slot": 2,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": true,
+        "image": "assets/testimonials/ghost-02-redacted.png",
+        "title": "Historical application assistance and spreadsheet handover (redacted excerpts)",
         "type": "Testimonial",
-        "qaOnly": true
+        "source": "LinkedIn messages · redacted screenshot excerpts",
+        "width": 1100,
+        "height": 675,
+        "text": "[Zoyeb, quoted in customer reply]\nI took 10 minutes to complete the application :-)\n\n[Customer]\nFor real!!!\n\nI saw it in my email\n\n[Private spreadsheet link omitted]\nThe spreadsheet is in my inbox i mean\n\nThanks man!\n\nHow can I reimburse this time you spent? I want to dive deeper and give you more money 😂😀\n\n[Zoyeb, subsequent clarification]\nAt least finish your application first. We will see when you get an interview."
       }
     ]
   },
