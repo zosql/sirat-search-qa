@@ -1,4 +1,4 @@
-/* CV, Job Search Strategy, LinkedIn, Job Discovery Ecosystem, Magic Links and Ghost Applying evidence in QA; other services retain labelled synthetic fixtures. */
+/* CV, Job Search Strategy, LinkedIn, Job Discovery Ecosystem, Magic Links, Ghost Applying and Interview Preparation evidence in QA; other services retain labelled synthetic fixtures. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -567,30 +567,45 @@ window.SS_TESTIMONIAL_QA = [
     "items": [
       {
         "slot": 1,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-12.png",
+        "title": "25+ interview preparation activities within historical reverse recruiting",
         "type": "Testimonial",
-        "qaOnly": true
+        "source": "LinkedIn recommendation",
+        "date": "3 December 2026",
+        "width": 1964,
+        "height": 1518,
+        "text": "I'm so glad I reached out to Zoyeb. I was working a demanding full-time consulting job and had very little time or energy left for a proper job search. Over six months, he took on the heavy lifting and turned an overwhelming process into something I could actually manage.\n\nLinkedIn and profile: He built my LinkedIn profile from scratch, down to guidance on the photo and banner, and repositioned it around the work I had actually done.\n\nMapping and connections: He mapped 340+ companies into a job-search ecosystem, subscribed to and followed them for job alerts, and added 1,000+ connections with recruiters and hiring managers in my field.\n\nJob Applications: He researched and added 400+ job links, and sent 140+ best-fit applications on my behalf. Each one had a customised CV, complete ATS form filling, and email and LinkedIn templates for the relevant hiring panel. This alone saved me countless evenings and weekends.\n\nInterview preparation: Across 25+ preparation activities, he researched every company, its interviewers, industry, competitors and products, and prepared a detailed workbook for each round, right up to advanced rounds. His mock calls and live answer-script practice taught me how to deliver my answers with confidence. Even when the domain was new to me, I walked in feeling ready.\n\nNegotiation and offers: He guided me through salary conversations and helped me think through offers clearly, so I could choose based on what I actually wanted.\n\nThanks to his work, I cleared multiple rounds and finally landed multiple offers and cherry picked the role I wanted.\n\nWhat I value most is that he treated my search as seriously as I did. He kept things moving even on weeks when I had nothing left to give. I couldn't have reached where I am today without his help and guidance, and I'm genuinely grateful.",
+        "featured": true
       },
       {
         "slot": 2,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
-        "type": "Referral",
-        "qaOnly": true
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/strategy-01.png",
+        "title": "Interview coaching, confidence and structured answers",
+        "type": "Testimonial",
+        "source": "LinkedIn Services review",
+        "date": "21 September 2026",
+        "width": 1912,
+        "height": 774,
+        "text": "Zoyeb was a huge help during my job search. He completely revamped my resume, sharpening it to highlight my HRMS implementation and stakeholder management experience. His interview coaching gave me real confidence and structure in how I told my story. Most valuable was his strategic guidance helping me prioritize the right roles and companies, and pushing me to keep my skills aligned with market demands. Practical, honest, and genuinely invested in my success.",
+        "featured": true
       },
       {
         "slot": 3,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
-        "type": "Success story",
-        "qaOnly": true
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": true,
+        "image": "assets/testimonials/interview-03.png",
+        "title": "Interview preparation coaching and useful preparation resources · 5/5",
+        "type": "Testimonial",
+        "source": "LinkedIn Services review",
+        "date": "27 September 2026",
+        "width": 1918,
+        "height": 680,
+        "text": "Zoyeb is an amazing coach and a guiding light for interview preparation. He is not only an expert at what he does but also very empathetic towards the candidates current situation. All the assets he creates in order to help folks prepare are very useful but more importantly the way he guides over a call is just brilliant."
       }
     ]
   },
