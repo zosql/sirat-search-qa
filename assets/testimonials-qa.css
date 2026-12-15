@@ -67,3 +67,7 @@
 
 /* CV evidence presentation: preserve image proportions and selected context. */
 .ss-t-image .ss-t-frame{display:block;position:relative;overflow:hidden;aspect-ratio:var(--ss-t-ratio);width:min(100%,calc(240px * var(--ss-t-ratio)));flex:none;background:#fffefa;border-radius:5px}.ss-t-image .ss-t-frame img{position:absolute;display:block;width:var(--ss-t-image-width);height:auto;max-width:none;max-height:none;left:var(--ss-t-image-left);top:var(--ss-t-image-top);margin:0}.ss-t-dialog .ss-t-frame{width:min(100%,calc(65dvh * var(--ss-t-ratio)))}.ss-t-evidence .ss-t-frame{width:100%}.ss-t-slide p,.ss-t-evidence p,.ss-t-dialog p{white-space:pre-line}.ss-t-navcard{text-wrap:balance}.ss-t-nav-service{color:#53655d}
+
+/* Explicit image frame sizing to avoid unsupported calc multiplication. */
+.ss-t-image .ss-t-frame{width:100%;max-width:var(--ss-t-frame-max,100%)}
+.ss-t-dialog .ss-t-frame{width:100%;max-width:100%}
