@@ -15,3 +15,6 @@ Owner approved all five ranked CV assets, in existing order. Originals visually 
 
 ## Extended evidence feed · batch 1
 CV page-only additions: SS-TE-0082, SS-TE-0091 and SS-TE-0007. Originals visually checked; existing redactions preserved. Historical free resume help explicitly labelled, no paid-service or guaranteed outcome claim. Featured top five unchanged; 8 CV page items, 18 older page candidates remain for targeted eligibility review. No production changes. Browser verification pending.
+
+## Extended evidence feed · batch 2
+CV page-only additions: SS-TE-0084, SS-TE-0008, SS-TE-0031, SS-TE-0077, SS-TE-0027. All five original screenshots visually inspected; original redactions retained. Audit described as free; referrals not sales; family feedback identified as indirect; integrated engagement not represented as CV-only outcome. Email preview cropped visually only. Existing carousel unchanged. 13 CV page items, 13 older candidates remain for targeted eligibility review. No production modifications; live browser acceptance pending.

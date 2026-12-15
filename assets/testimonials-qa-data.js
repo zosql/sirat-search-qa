@@ -138,6 +138,73 @@ window.SS_TESTIMONIAL_QA = [
         "width": 2048,
         "height": 441,
         "text": "Thankyou so much, this is very comprehensive and helpful 🙏\n\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization.."
+      },
+      {
+        "slot": 9,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-09.png",
+        "title": "Free resume audit and actionable feedback",
+        "type": "Testimonial",
+        "source": "LinkedIn post",
+        "width": 1142,
+        "height": 1788,
+        "text": "Amazing People on LinkedIn Part 1 🙌\n\nYesterday I connected with Zoyeb Batliwala on LinkedIn.\n\nBefore accepting, I did what most of us do checked mutual connections. There weren't many, but 3 of them I knew personally. That was enough to know this wasn't a random add.\n\nWe got talking, and Zoyeb offered to audit my resume. I said yes, expecting the usual generic feedback.\n\nI was wrong. The audit was sharp, specific, and genuinely useful - the kind of feedback that makes you go back and rewrite sections you thought were already fine.\n\nWhen I asked for a quick call to go deeper, he handled it with complete professionalism – clear on what he could offer, respectful of both our time, no awkwardness at all.\n\nThat combination of real expertise and how you handle a boundary tells you a lot about someone.\n\nZoyeb, thank you for the time and the value. Looking forward to collaborating down the line.\n\nAnd if it's useful, I run a WhatsApp community of NCI (National College of Ireland) alumni actively navigating job searches across India, Ireland, and the EU. A good number of them could genuinely benefit from what you do. Happy to make the connection.\n\nThis is what LinkedIn should feel like more often: fewer transactions, more real conversations.\n\n#AmazingPeopleOnLinkedIn\n#Networking\n#ResumeReview\n#CareerGrowth\n#NCIAlumni"
+      },
+      {
+        "slot": 10,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-10.jpeg",
+        "title": "CV formatting, readability and confidence",
+        "type": "Testimonial",
+        "source": "Email",
+        "width": 1080,
+        "height": 1842,
+        "text": "Hi Zoyeb,\n\nThanks for the quick response and for sharing both the PDF and DOC files. Some aspects of the formatting and readability are definitely new to me, but they make sense. Not going to lie, this builds confidence.",
+        "crop": [
+          0,
+          0.48,
+          1,
+          0.52
+        ]
+      },
+      {
+        "slot": 11,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-11.jpeg",
+        "title": "Multiple resume service referrals",
+        "type": "Referral",
+        "source": "LinkedIn messages",
+        "width": 723,
+        "height": 1536,
+        "text": "Please connect with [redacted], I'll share his number\n\nHe needs resume\n\nJazakallahu khaira\n\nPlease connect with [redacted] as well. He also needs resume..\n\nPlease connect with [redacted]. He may require portfolio creation and cv support as well. Check with him once"
+      },
+      {
+        "slot": 12,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-12.png",
+        "title": "Customised CVs within a reverse recruiting engagement",
+        "type": "Success story",
+        "source": "LinkedIn recommendation",
+        "date": "3 December 2026",
+        "width": 1964,
+        "height": 1518,
+        "text": "I'm so glad I reached out to Zoyeb. I was working a demanding full-time consulting job and had very little time or energy left for a proper job search. Over six months, he took on the heavy lifting and turned an overwhelming process into something I could actually manage.\n\nLinkedIn and profile: He built my LinkedIn profile from scratch, down to guidance on the photo and banner, and repositioned it around the work I had actually done.\n\nMapping and connections: He mapped 340+ companies into a job-search ecosystem, subscribed to and followed them for job alerts, and added 1,000+ connections with recruiters and hiring managers in my field.\n\nJob Applications: He researched and added 400+ job links, and sent 140+ best-fit applications on my behalf. Each one had a customised CV, complete ATS form filling, and email and LinkedIn templates for the relevant hiring panel. This alone saved me countless evenings and weekends.\n\nInterview preparation: Across 25+ preparation activities, he researched every company, its interviewers, industry, competitors and products, and prepared a detailed workbook for each round, right up to advanced rounds. His mock calls and live answer-script practice taught me how to deliver my answers with confidence. Even when the domain was new to me, I walked in feeling ready.\n\nNegotiation and offers: He guided me through salary conversations and helped me think through offers clearly, so I could choose based on what I actually wanted.\n\nThanks to his work, I cleared multiple rounds and finally landed multiple offers and cherry picked the role I wanted.\n\nWhat I value most is that he treated my search as seriously as I did. He kept things moving even on weeks when I had nothing left to give. I couldn't have reached where I am today without his help and guidance, and I'm genuinely grateful."
+      },
+      {
+        "slot": 13,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-13.jpeg",
+        "title": "Family referral and feedback on resume and Magic Links support",
+        "type": "Referral",
+        "source": "WhatsApp",
+        "width": 1904,
+        "height": 1536,
+        "text": "My son [redacted] has also availed few of your services recently\n\nEven I wish to explore few services from the bouquet of services you have shared on group pls let me know a good time to connect\n\nQuestion: I hope he has benefited from the Magic Links pack and his resume revamp :-)\n\nReply: Yes he is"
       }
     ]
   },
