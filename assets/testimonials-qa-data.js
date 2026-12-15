@@ -1,4 +1,4 @@
-/* CV, Job Search Strategy, LinkedIn and Job Discovery Ecosystem evidence in QA; other services retain labelled synthetic fixtures. */
+/* CV, Job Search Strategy, LinkedIn, Job Discovery Ecosystem and Magic Links evidence in QA; other services retain labelled synthetic fixtures. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -509,12 +509,22 @@ window.SS_TESTIMONIAL_QA = [
     "items": [
       {
         "slot": 1,
-        "status": "pending_clearance",
-        "text": null,
-        "attribution": null,
-        "sourceUrl": null,
-        "type": "Referral",
-        "qaOnly": true
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": true,
+        "image": "assets/testimonials/magic-01.jpeg",
+        "title": "Magic Links purchase feedback and direct application use",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 764,
+        "height": 1536,
+        "crop": [
+          0,
+          0.44,
+          1,
+          0.43
+        ],
+        "text": "Also i have applied in companies through those magic links\n\nSearching for more and then will apply\n\n[Feedback requested by Zoyeb]\nThank you I was hoping for feedback on the magic links your purchased 🙂\n\nExcellent service! Fast, reliable, and easy to use. Very happy with my purchase."
       }
     ]
   },
