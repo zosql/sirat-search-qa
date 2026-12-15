@@ -271,6 +271,97 @@ window.SS_TESTIMONIAL_QA = [
           1,
           0.3
         ]
+      },
+      {
+        "slot": 18,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-18.jpeg",
+        "title": "Family referral for job search and CV update",
+        "type": "Referral",
+        "source": "WhatsApp",
+        "width": 1280,
+        "height": 1481,
+        "text": "Bro... Sharing your deets with my younger brother. He needs help in job search and CV update. He is already on notice with 15 days left and not many options... Need your guidance\n\nPls charge full fees.. Hear him out and help him out any way you can"
+      },
+      {
+        "slot": 19,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-19.jpeg",
+        "title": "Appreciation after resume delivery",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 2048,
+        "height": 1507,
+        "text": "Thats awesome brother\n\nThank you",
+        "crop": [
+          0,
+          0.85,
+          0.28,
+          0.14
+        ]
+      },
+      {
+        "slot": 20,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-20.jpeg",
+        "title": "Positive resume feedback and further guidance enquiry",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 746,
+        "height": 1536,
+        "text": "Looks good, thank you so much\n\nCan you help in getting in jobs too?\n\nI dont get much calls for the interview"
+      },
+      {
+        "slot": 21,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-21.jpeg",
+        "title": "Family referral for a teacher's resume",
+        "type": "Referral",
+        "source": "LinkedIn messages",
+        "width": 691,
+        "height": 1536,
+        "text": "No problem. He asked me so I referred\n\nI need a help for a resume. Please ping me when you are available\n\nMy elder brother is a school teacher. He has very good experience and qualification [redacted] I want him to explore opportunities in UAE. Can you prepare his resume accordingly? I'll share his details."
+      },
+      {
+        "slot": 22,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-22.jpeg",
+        "title": "Resume appreciation and recommendation intention",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 691,
+        "height": 1536,
+        "text": "Mashaallah\n\nThanks a lot. This looks really great\n\nI'll recommend more people.. May Allah give you all the success"
+      },
+      {
+        "slot": 23,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-23.png",
+        "title": "Feedback on free CV audit",
+        "type": "Testimonial",
+        "source": "LinkedIn comment",
+        "width": 1280,
+        "height": 1578,
+        "text": "yes I did thank you for your suggestion"
+      },
+      {
+        "slot": 24,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-24.png",
+        "title": "Resume updating review · 4.5/5",
+        "type": "Testimonial",
+        "source": "LinkedIn Services review",
+        "width": 1932,
+        "height": 596,
+        "text": "Professional Resume Updating services",
+        "date": "11 November 2026"
       }
     ]
   },
