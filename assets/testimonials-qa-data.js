@@ -205,6 +205,72 @@ window.SS_TESTIMONIAL_QA = [
         "width": 1904,
         "height": 1536,
         "text": "My son [redacted] has also availed few of your services recently\n\nEven I wish to explore few services from the bouquet of services you have shared on group pls let me know a good time to connect\n\nQuestion: I hope he has benefited from the Magic Links pack and his resume revamp :-)\n\nReply: Yes he is"
+      },
+      {
+        "slot": 14,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-14.jpeg",
+        "title": "Resume referrals to family and friends",
+        "type": "Referral",
+        "source": "WhatsApp",
+        "width": 691,
+        "height": 1536,
+        "text": "Hi Zoyeb ji my sister [redacted] will get in touch with you for resume uplift\n\nOne more friend of mine [redacted] will get in touch with you"
+      },
+      {
+        "slot": 15,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-15.jpeg",
+        "title": "Resume satisfaction and Naukri upload",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 766,
+        "height": 1536,
+        "text": "fantastic\n\ndone i m able to download it\n\nresume is really fanastic\n\nhave uploaded on naukri.com\n\nlets see",
+        "crop": [
+          0,
+          0.435,
+          1,
+          0.455
+        ]
+      },
+      {
+        "slot": 16,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-16.jpeg",
+        "title": "Referred enquiry for spouse's resume",
+        "type": "Referral",
+        "source": "WhatsApp",
+        "width": 790,
+        "height": 1536,
+        "text": "Hii Zoyeb,\nGot your reference from [redacted]\nI want to build a resume for My wife.",
+        "crop": [
+          0,
+          0.068,
+          1,
+          0.11
+        ]
+      },
+      {
+        "slot": 17,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-17.jpeg",
+        "title": "CV appreciation and LinkedIn service enquiry",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 691,
+        "height": 1536,
+        "text": "Thank you\n\nI liked the cv thank you very much\n\nPlease let mr know your charges for LinkedIn profile",
+        "crop": [
+          0,
+          0.61,
+          1,
+          0.3
+        ]
       }
     ]
   },

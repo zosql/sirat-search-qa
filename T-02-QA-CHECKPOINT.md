@@ -18,3 +18,6 @@ CV page-only additions: SS-TE-0082, SS-TE-0091 and SS-TE-0007. Originals visuall
 
 ## Extended evidence feed · batch 2
 CV page-only additions: SS-TE-0084, SS-TE-0008, SS-TE-0031, SS-TE-0077, SS-TE-0027. All five original screenshots visually inspected; original redactions retained. Audit described as free; referrals not sales; family feedback identified as indirect; integrated engagement not represented as CV-only outcome. Email preview cropped visually only. Existing carousel unchanged. 13 CV page items, 13 older candidates remain for targeted eligibility review. No production modifications; live browser acceptance pending.
+
+## Extended evidence feed · batch 3
+CV page-only additions: SS-TE-0032, SS-TE-0074, SS-TE-0034, SS-TE-0025. Visually verified originals; existing redactions retained. Referrals/enquiries not counted as sales; upload not equated to callback. SS-TE-0013 held for permanent redaction of a resume preview containing potential personal contact details. 17 CV page items; 9 older candidates remain, including held item. Header brand on testimonials page links to ../#top; homepage target confirmed. Featured carousel unchanged. No production changes. Live browser acceptance pending.
