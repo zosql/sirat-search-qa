@@ -1,4 +1,4 @@
-/* T-02 QA: revised featured shortlist and targeted supplemental asset cleanup integrated. Publication clearance and browser acceptance pending. */
+/* T-02 QA: revised featured shortlist, targeted cleanup and owner-selected additional strategy feedback integrated. Publication clearance and browser acceptance pending. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -81,6 +81,19 @@ window.SS_TESTIMONIAL_QA = [
         "width": 740,
         "height": 1536,
         "text": "I have started using Claude for search\n\nI might do and check it properly after work\n\nThank you so much for guidance"
+      },
+      {
+        "slot": 7,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": true,
+        "image": "assets/testimonials/strategy-07-redacted.png",
+        "title": "Recruiter-led strategy calls, search techniques and tracking guidance",
+        "type": "Testimonial",
+        "source": "LinkedIn messages · redacted screenshot excerpt",
+        "width": 1500,
+        "height": 990,
+        "text": "Zoyeb, absolutely. Some of the insights you provided from the recruiters side were quite useful. Like removing the location, adapting the profile summary to showcase what recruiters would be looking for, whom to reach out to, how to find them, and that Google Boolean search approach, it was something we came across for the first time. Also, the data management sheet. Quite worth it. Thank you for that.\nWould definitely refer you to my network.\nFingers crossed. Let's see how soon now we have the job we are looking for."
       }
     ]
   },
