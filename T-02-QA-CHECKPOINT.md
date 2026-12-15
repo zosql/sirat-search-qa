@@ -78,3 +78,6 @@ Owner explicitly instructed original screenshots as supplied, including visible 
 
 ## Final original restoration · 15 Dec
 Owner explicitly directed restoration of SS-TE-0013 CV slot 25 as supplied. Original blob e93092651b2f66d3534fa2da9f7fb83709329941, 1901×1536, retained without assistant edits. All 16 restored originals now in QA, 47 displayed placements and 25 featured; existing source redactions preserved. No production changes. Earlier privacy concern recorded; publication approval remains separate.
+
+## Owner-requested carousel refinement · 15 Dec
+All inline carousels now hide visible transcriptions while retaining screen-reader descriptions; existing titles, source metadata, enlargement and dedicated feed preserved. Desktop pointer devices receive translucent previous/next controls over the screenshot area; mobile keeps below-image controls and swipe. Existing dots, keyboard controls, final view-all card, original images, 25 featured and 47 placements unchanged. Both HTML pages cache-busted. QA only; visual/browser acceptance pending.

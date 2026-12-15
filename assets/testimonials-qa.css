@@ -71,3 +71,21 @@
 /* Explicit image frame sizing to avoid unsupported calc multiplication. */
 .ss-t-image .ss-t-frame{width:100%;max-width:var(--ss-t-frame-max,100%)}
 .ss-t-dialog .ss-t-frame{width:100%;max-width:100%}
+
+/* Owner-approved screenshot-first carousel. Keep originals and accessible text intact. */
+.ss-t-inline .ss-t-sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.ss-t-inline .ss-t-caption h5{font:600 1rem/1.4 Inter,system-ui,sans-serif;color:#142924;margin:12px 0 4px}
+.ss-t-inline .ss-t-caption p{font:400 .8125rem/1.5 Inter,system-ui,sans-serif;color:#53655d;margin:0;overflow-wrap:anywhere}
+.ss-t-inline .ss-t-caption[hidden]{display:none!important}
+.ss-t-inline .ss-t-stage.ss-t-controls{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;grid-template-rows:auto auto;gap:0;margin:0;align-items:center;min-width:0}
+.ss-t-inline .ss-t-track{grid-column:1/-1;grid-row:1;min-width:0}
+.ss-t-inline .ss-t-prev{grid-column:1;grid-row:2;justify-self:start}
+.ss-t-inline .ss-t-next{grid-column:3;grid-row:2;justify-self:end}
+.ss-t-inline .ss-t-dots{grid-column:2;grid-row:2;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;min-width:0}
+@media(min-width:711px) and (hover:hover) and (pointer:fine){
+.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-prev,.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-next{grid-row:1;align-self:center;z-index:2;width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%;background:rgba(16,41,35,.72);color:#fffefa;border:1px solid rgba(255,254,250,.55);box-shadow:0 2px 8px #10292326;font-size:1.75rem;line-height:1}
+.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-prev{margin-left:8px}.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-next{margin-right:8px}
+.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-prev:hover:not(:disabled),.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-next:hover:not(:disabled){background:#102923}
+.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-prev:disabled,.ss-t-inline .ss-t-stage.ss-t-controls>.ss-t-next:disabled{opacity:.3}
+.ss-t-inline .ss-t-dots{grid-column:1/-1}
+}
