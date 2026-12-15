@@ -1,4 +1,4 @@
-/* T-02 QA: all nine revised featured service groups populated; no synthetic fixture entries remain. Publication clearance and browser acceptance pending. */
+/* T-02 QA: featured shortlist integrated; targeted asset privacy cleanup in progress. Publication clearance and browser acceptance pending. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -48,18 +48,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": false,
-        "image": "assets/testimonials/strategy-04.jpeg",
+        "image": "assets/testimonials/strategy-04-redacted.jpeg",
         "title": "Free job search guidance",
         "type": "Testimonial",
         "source": "LinkedIn messages",
-        "width": 691,
-        "height": 1536,
-        "crop": [
-          0,
-          0.6,
-          1,
-          0.29
-        ],
+        "width": 592,
+        "height": 160,
         "text": "Woww\n\nThank you so much for such a detailed guidance"
       },
       {
@@ -110,19 +104,13 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 2,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-02.jpeg",
+        "image": "assets/testimonials/cv-02-redacted.jpeg",
         "title": "Using the revised CV",
         "type": "Success story",
         "source": "WhatsApp",
         "text": "Hi Zoyeb, yes I like your service which you made for me\nAnd yes I’m in under probation right now hoping for best.\nAnd of course yes, I used your revised CV because its ATS friendly and it worked very well.",
-        "width": 762,
-        "height": 1536,
-        "crop": [
-          0,
-          0.34,
-          1,
-          0.43
-        ]
+        "width": 736,
+        "height": 320
       },
       {
         "slot": 3,
@@ -221,19 +209,13 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 10,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-10.jpeg",
+        "image": "assets/testimonials/cv-10-redacted.jpeg",
         "title": "CV formatting, readability and confidence",
         "type": "Testimonial",
         "source": "Email",
-        "width": 1080,
-        "height": 1842,
-        "text": "Hi Zoyeb,\n\nThanks for the quick response and for sharing both the PDF and DOC files. Some aspects of the formatting and readability are definitely new to me, but they make sense. Not going to lie, this builds confidence.",
-        "crop": [
-          0,
-          0.48,
-          1,
-          0.52
-        ]
+        "width": 1024,
+        "height": 304,
+        "text": "Hi Zoyeb,\n\nThanks for the quick response and for sharing both the PDF and DOC files. Some aspects of the formatting and readability are definitely new to me, but they make sense. Not going to lie, this builds confidence."
       },
       {
         "slot": 11,
@@ -288,55 +270,37 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 15,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-15.jpeg",
+        "image": "assets/testimonials/cv-15-redacted.jpeg",
         "title": "Resume satisfaction and Naukri upload",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 766,
-        "height": 1536,
-        "text": "fantastic\n\ndone i m able to download it\n\nresume is really fanastic\n\nhave uploaded on naukri.com\n\nlets see",
-        "crop": [
-          0,
-          0.435,
-          1,
-          0.455
-        ]
+        "width": 768,
+        "height": 704,
+        "text": "fantastic\n\ndone i m able to download it\n\nresume is really fanastic\n\nhave uploaded on naukri.com\n\nlets see"
       },
       {
         "slot": 16,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-16.jpeg",
+        "image": "assets/testimonials/cv-16-redacted.jpeg",
         "title": "Referred enquiry for spouse's resume",
         "type": "Referral",
         "source": "WhatsApp",
-        "width": 790,
-        "height": 1536,
-        "text": "Hii Zoyeb,\nGot your reference from [redacted]\nI want to build a resume for My wife.",
-        "crop": [
-          0,
-          0.068,
-          1,
-          0.11
-        ]
+        "width": 672,
+        "height": 176,
+        "text": "Hii Zoyeb,\nGot your reference from [redacted]\nI want to build a resume for My wife."
       },
       {
         "slot": 17,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-17.jpeg",
+        "image": "assets/testimonials/cv-17-redacted.jpeg",
         "title": "CV appreciation and LinkedIn service enquiry",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 691,
-        "height": 1536,
-        "text": "Thank you\n\nI liked the cv thank you very much\n\nPlease let mr know your charges for LinkedIn profile",
-        "crop": [
-          0,
-          0.61,
-          1,
-          0.3
-        ]
+        "width": 624,
+        "height": 320,
+        "text": "Thank you\n\nI liked the cv thank you very much\n\nPlease let mr know your charges for LinkedIn profile"
       },
       {
         "slot": 18,
@@ -354,19 +318,13 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 19,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-19.jpeg",
+        "image": "assets/testimonials/cv-19-redacted.jpeg",
         "title": "Appreciation after resume delivery",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 2048,
-        "height": 1507,
-        "text": "Thats awesome brother\n\nThank you",
-        "crop": [
-          0,
-          0.85,
-          0.28,
-          0.14
-        ]
+        "width": 608,
+        "height": 208,
+        "text": "Thats awesome brother\n\nThank you"
       },
       {
         "slot": 20,
@@ -428,6 +386,19 @@ window.SS_TESTIMONIAL_QA = [
         "height": 596,
         "text": "Professional Resume Updating services",
         "date": "11 November 2026"
+      },
+      {
+        "slot": 25,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-25-redacted.jpeg",
+        "title": "Appreciation following historical CV delivery (redacted excerpts)",
+        "type": "Testimonial",
+        "source": "WhatsApp · redacted screenshot excerpts",
+        "width": 544,
+        "height": 320,
+        "text": "Awesome! Thank you, Zoyeb.\n\nThank you!\n\nThanks for all the help!"
       }
     ]
   },
@@ -487,18 +458,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/discovery-02.jpeg",
+        "image": "assets/testimonials/discovery-02-redacted.jpeg",
         "title": "Historical job discovery assistance and shortlist feedback",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 2048,
-        "height": 1510,
-        "crop": [
-          0.01,
-          0.705,
-          0.36,
-          0.255
-        ],
+        "width": 800,
+        "height": 416,
         "text": "Shortlisted some from the added ones\n\nWill do rest tomorrow\n\nThere are great links that you have added\n\nI will see all of them and add more in sheet"
       }
     ]
@@ -512,18 +477,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/magic-01.jpeg",
+        "image": "assets/testimonials/magic-01-redacted.jpeg",
         "title": "Magic Links purchase feedback and direct application use",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 764,
-        "height": 1536,
-        "crop": [
-          0,
-          0.44,
-          1,
-          0.43
-        ],
+        "width": 768,
+        "height": 672,
         "text": "Also i have applied in companies through those magic links\n\nSearching for more and then will apply\n\n[Feedback requested by Zoyeb]\nThank you I was hoping for feedback on the magic links your purchased 🙂\n\nExcellent service! Fast, reliable, and easy to use. Very happy with my purchase."
       }
     ]
