@@ -396,13 +396,16 @@ window.SS_TESTIMONIAL_QA = [
       },
       {
         "slot": 25,
-        "status": "held_private_original",
+        "status": "approved",
         "approvalScope": "qa",
         "featured": false,
         "title": "Appreciation following historical CV delivery",
         "type": "Testimonial",
         "source": "WhatsApp · redacted screenshot excerpts",
-        "text": "Awesome! Thank you, Zoyeb.\n\nThank you!\n\nThanks for all the help!"
+        "text": "Awesome! Thank you, Zoyeb.\n\nThank you!\n\nThanks for all the help!",
+        "image": "assets/testimonials/cv-25.jpeg",
+        "width": 1901,
+        "height": 1536
       }
     ]
   },
