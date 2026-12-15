@@ -1,4 +1,4 @@
-/* T-02 QA: featured shortlist integrated; targeted asset privacy cleanup in progress. Publication clearance and browser acceptance pending. */
+/* T-02 QA: revised featured shortlist and targeted supplemental asset cleanup integrated. Publication clearance and browser acceptance pending. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -129,19 +129,13 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 4,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-04.png",
+        "image": "assets/testimonials/cv-04-redacted.png",
         "title": "Professional presentation and satisfaction",
         "type": "Testimonial",
         "source": "WhatsApp",
         "text": "Thank you so much for the amazing work on my CV....\nI really appreciate the time and effort you put into it...CV looks very professional, well-structured and exactly what I was looking for....I genuinely loved the way you are highlighted my skills and experience. I'm very happy with the result and I'm confident it will help me in my job applications....\nThank you once again for your work and support....🥰💐",
-        "width": 1280,
-        "height": 930,
-        "crop": [
-          0,
-          0.18,
-          0.68,
-          0.26
-        ]
+        "width": 870,
+        "height": 242
       },
       {
         "slot": 5,
@@ -484,6 +478,32 @@ window.SS_TESTIMONIAL_QA = [
         "width": 768,
         "height": 672,
         "text": "Also i have applied in companies through those magic links\n\nSearching for more and then will apply\n\n[Feedback requested by Zoyeb]\nThank you I was hoping for feedback on the magic links your purchased 🙂\n\nExcellent service! Fast, reliable, and easy to use. Very happy with my purchase."
+      },
+      {
+        "slot": 2,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/magic-02-redacted.jpeg",
+        "title": "Historical complimentary Magic Link sample feedback",
+        "type": "Testimonial",
+        "source": "LinkedIn messages · redacted screenshot excerpt",
+        "width": 512,
+        "height": 96,
+        "text": "This link [private link redacted] is awesome"
+      },
+      {
+        "slot": 3,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/magic-03-redacted.jpeg",
+        "title": "Personalised complimentary Magic Link sample feedback (redacted excerpts)",
+        "type": "Testimonial",
+        "source": "LinkedIn messages · redacted screenshot excerpts",
+        "width": 352,
+        "height": 128,
+        "text": "Thanks for sharing\n\nThat was great!"
       }
     ]
   },
@@ -565,6 +585,19 @@ window.SS_TESTIMONIAL_QA = [
         "width": 1918,
         "height": 680,
         "text": "Zoyeb is an amazing coach and a guiding light for interview preparation. He is not only an expert at what he does but also very empathetic towards the candidates current situation. All the assets he creates in order to help folks prepare are very useful but more importantly the way he guides over a call is just brilliant."
+      },
+      {
+        "slot": 4,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/interview-04-redacted.jpeg",
+        "title": "Informal screening preparation guidance",
+        "type": "Testimonial",
+        "source": "WhatsApp · redacted screenshot excerpt",
+        "width": 768,
+        "height": 1040,
+        "text": "Thank you...\n\nI really appreciate the quick guidance...\n🙏"
       }
     ]
   },
