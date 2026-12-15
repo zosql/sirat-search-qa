@@ -48,12 +48,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": false,
-        "image": "assets/testimonials/strategy-04-redacted.jpeg",
+        "image": "assets/testimonials/strategy-04.jpeg",
         "title": "Free job search guidance",
         "type": "Testimonial",
         "source": "LinkedIn messages",
-        "width": 592,
-        "height": 160,
+        "width": 691,
+        "height": 1536,
         "text": "Woww\n\nThank you so much for such a detailed guidance"
       },
       {
@@ -87,12 +87,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/strategy-07-redacted.png",
+        "image": "assets/testimonials/strategy-07.png",
         "title": "Recruiter-led strategy calls, search techniques and tracking guidance",
         "type": "Testimonial",
         "source": "LinkedIn messages · redacted screenshot excerpt",
-        "width": 1500,
-        "height": 990,
+        "width": 1942,
+        "height": 1848,
         "text": "Zoyeb, absolutely. Some of the insights you provided from the recruiters side were quite useful. Like removing the location, adapting the profile summary to showcase what recruiters would be looking for, whom to reach out to, how to find them, and that Google Boolean search approach, it was something we came across for the first time. Also, the data management sheet. Quite worth it. Thank you for that.\nWould definitely refer you to my network.\nFingers crossed. Let's see how soon now we have the job we are looking for."
       }
     ]
@@ -117,13 +117,13 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 2,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-02-redacted.jpeg",
+        "image": "assets/testimonials/cv-02.jpeg",
         "title": "Using the revised CV",
         "type": "Success story",
         "source": "WhatsApp",
         "text": "Hi Zoyeb, yes I like your service which you made for me\nAnd yes I’m in under probation right now hoping for best.\nAnd of course yes, I used your revised CV because its ATS friendly and it worked very well.",
-        "width": 736,
-        "height": 320
+        "width": 762,
+        "height": 1536
       },
       {
         "slot": 3,
@@ -142,13 +142,13 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 4,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-04-redacted.png",
+        "image": "assets/testimonials/cv-04.png",
         "title": "Professional presentation and satisfaction",
         "type": "Testimonial",
         "source": "WhatsApp",
         "text": "Thank you so much for the amazing work on my CV....\nI really appreciate the time and effort you put into it...CV looks very professional, well-structured and exactly what I was looking for....I genuinely loved the way you are highlighted my skills and experience. I'm very happy with the result and I'm confident it will help me in my job applications....\nThank you once again for your work and support....🥰💐",
-        "width": 870,
-        "height": 242
+        "width": 1280,
+        "height": 930
       },
       {
         "slot": 5,
@@ -216,12 +216,12 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 10,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-10-redacted.jpeg",
+        "image": "assets/testimonials/cv-10.jpeg",
         "title": "CV formatting, readability and confidence",
         "type": "Testimonial",
         "source": "Email",
-        "width": 1024,
-        "height": 304,
+        "width": 1080,
+        "height": 1842,
         "text": "Hi Zoyeb,\n\nThanks for the quick response and for sharing both the PDF and DOC files. Some aspects of the formatting and readability are definitely new to me, but they make sense. Not going to lie, this builds confidence."
       },
       {
@@ -277,36 +277,36 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 15,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-15-redacted.jpeg",
+        "image": "assets/testimonials/cv-15.jpeg",
         "title": "Resume satisfaction and Naukri upload",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 768,
-        "height": 704,
+        "width": 766,
+        "height": 1536,
         "text": "fantastic\n\ndone i m able to download it\n\nresume is really fanastic\n\nhave uploaded on naukri.com\n\nlets see"
       },
       {
         "slot": 16,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-16-redacted.jpeg",
+        "image": "assets/testimonials/cv-16.jpeg",
         "title": "Referred enquiry for spouse's resume",
         "type": "Referral",
         "source": "WhatsApp",
-        "width": 672,
-        "height": 176,
+        "width": 790,
+        "height": 1536,
         "text": "Hii Zoyeb,\nGot your reference from [redacted]\nI want to build a resume for My wife."
       },
       {
         "slot": 17,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-17-redacted.jpeg",
+        "image": "assets/testimonials/cv-17.jpeg",
         "title": "CV appreciation and LinkedIn service enquiry",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 624,
-        "height": 320,
+        "width": 691,
+        "height": 1536,
         "text": "Thank you\n\nI liked the cv thank you very much\n\nPlease let mr know your charges for LinkedIn profile"
       },
       {
@@ -325,12 +325,12 @@ window.SS_TESTIMONIAL_QA = [
         "slot": 19,
         "status": "approved",
         "approvalScope": "qa",
-        "image": "assets/testimonials/cv-19-redacted.jpeg",
+        "image": "assets/testimonials/cv-19.jpeg",
         "title": "Appreciation after resume delivery",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 608,
-        "height": 208,
+        "width": 2048,
+        "height": 1507,
         "text": "Thats awesome brother\n\nThank you"
       },
       {
@@ -396,15 +396,12 @@ window.SS_TESTIMONIAL_QA = [
       },
       {
         "slot": 25,
-        "status": "approved",
+        "status": "held_private_original",
         "approvalScope": "qa",
         "featured": false,
-        "image": "assets/testimonials/cv-25-redacted.jpeg",
-        "title": "Appreciation following historical CV delivery (redacted excerpts)",
+        "title": "Appreciation following historical CV delivery",
         "type": "Testimonial",
         "source": "WhatsApp · redacted screenshot excerpts",
-        "width": 544,
-        "height": 320,
         "text": "Awesome! Thank you, Zoyeb.\n\nThank you!\n\nThanks for all the help!"
       }
     ]
@@ -465,12 +462,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/discovery-02-redacted.jpeg",
+        "image": "assets/testimonials/discovery-02.jpeg",
         "title": "Historical job discovery assistance and shortlist feedback",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 800,
-        "height": 416,
+        "width": 2048,
+        "height": 1510,
         "text": "Shortlisted some from the added ones\n\nWill do rest tomorrow\n\nThere are great links that you have added\n\nI will see all of them and add more in sheet"
       }
     ]
@@ -484,12 +481,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/magic-01-redacted.jpeg",
+        "image": "assets/testimonials/magic-01.jpeg",
         "title": "Magic Links purchase feedback and direct application use",
         "type": "Testimonial",
         "source": "WhatsApp",
-        "width": 768,
-        "height": 672,
+        "width": 764,
+        "height": 1536,
         "text": "Also i have applied in companies through those magic links\n\nSearching for more and then will apply\n\n[Feedback requested by Zoyeb]\nThank you I was hoping for feedback on the magic links your purchased 🙂\n\nExcellent service! Fast, reliable, and easy to use. Very happy with my purchase."
       },
       {
@@ -497,12 +494,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/magic-02-redacted.jpeg",
+        "image": "assets/testimonials/magic-02.jpeg",
         "title": "Historical complimentary Magic Link sample feedback",
         "type": "Testimonial",
         "source": "LinkedIn messages · redacted screenshot excerpt",
-        "width": 512,
-        "height": 96,
+        "width": 800,
+        "height": 1468,
         "text": "This link [private link redacted] is awesome"
       },
       {
@@ -510,12 +507,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/magic-03-redacted.jpeg",
-        "title": "Personalised complimentary Magic Link sample feedback (redacted excerpts)",
+        "image": "assets/testimonials/magic-03.jpeg",
+        "title": "Personalised complimentary Magic Link sample feedback",
         "type": "Testimonial",
         "source": "LinkedIn messages · redacted screenshot excerpts",
-        "width": 352,
-        "height": 128,
+        "width": 628,
+        "height": 1536,
         "text": "Thanks for sharing\n\nThat was great!"
       }
     ]
@@ -543,12 +540,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/ghost-02-redacted.png",
-        "title": "Historical application assistance and spreadsheet handover (redacted excerpts)",
+        "image": "assets/testimonials/ghost-02.png",
+        "title": "Historical application assistance and spreadsheet handover",
         "type": "Testimonial",
         "source": "LinkedIn messages · redacted screenshot excerpts",
-        "width": 1100,
-        "height": 675,
+        "width": 1280,
+        "height": 1620,
         "text": "[Zoyeb, quoted in customer reply]\nI took 10 minutes to complete the application :-)\n\n[Customer]\nFor real!!!\n\nI saw it in my email\n\n[Private spreadsheet link omitted]\nThe spreadsheet is in my inbox i mean\n\nThanks man!\n\nHow can I reimburse this time you spent? I want to dive deeper and give you more money 😂😀\n\n[Zoyeb, subsequent clarification]\nAt least finish your application first. We will see when you get an interview."
       }
     ]
@@ -604,12 +601,12 @@ window.SS_TESTIMONIAL_QA = [
         "status": "approved",
         "approvalScope": "qa",
         "featured": true,
-        "image": "assets/testimonials/interview-04-redacted.jpeg",
+        "image": "assets/testimonials/interview-04.jpeg",
         "title": "Informal screening preparation guidance",
         "type": "Testimonial",
         "source": "WhatsApp · redacted screenshot excerpt",
-        "width": 768,
-        "height": 1040,
+        "width": 759,
+        "height": 1536,
         "text": "Thank you...\n\nI really appreciate the quick guidance...\n🙏"
       }
     ]
