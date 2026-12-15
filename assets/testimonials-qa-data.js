@@ -1,4 +1,4 @@
-/* Owner-approved CV evidence in QA; other services contain synthetic fixtures. */
+/* Owner-approved CV featured evidence and additional QA-reviewed page evidence; other services retain synthetic fixtures. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -100,6 +100,44 @@ window.SS_TESTIMONIAL_QA = [
         "text": "Thanks for the help, the resume looks good. What is the difference between the previous mail and the one you sent after that though?\nMy friend might text you for your help with the same, I have shared your number with him",
         "width": 1554,
         "height": 959
+      },
+      {
+        "slot": 6,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-06.png",
+        "title": "Resume writing and career confidence",
+        "type": "Testimonial",
+        "source": "LinkedIn Services review",
+        "date": "23 September 2026",
+        "width": 1916,
+        "height": 782,
+        "text": "I had a fantastic experience working with Zoyeb on my resume. He is incredibly professional, supportive, and genuinely dedicated to delivering great work. He understood my requirements perfectly and transformed my resume in a way that gave me much more confidence about my career growth. If you’re feeling stressed or worried about your resume, I highly recommend Zoyeb’s resume writing service. My experience has been excellent, and I would definitely recommend him to everyone!"
+      },
+      {
+        "slot": 7,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-07.png",
+        "title": "Free resume support and interview progress",
+        "type": "Success story",
+        "source": "LinkedIn recommendation",
+        "date": "27 August 2025",
+        "width": 1976,
+        "height": 770,
+        "text": "I want to take a moment to thank my colleague Zoyeb Batliwala who went out of his way to help me build my resume during the initial stages of my job search. His guidance and support played a key role in helping me crack interviews and move forward in my career.\n\nIn today’s world, where many services have become highly Mercantile, it’s truly rare and inspiring to see people who still believe in offering their time, skills, and expertise gratis — purely to help others grow.\n\nIt’s a pleasure to work alongside people like Zoyeb who remind us that kindness and collaboration are still the strongest pillars of professional growth. 🌟\n\n#Gratitude #Teamwork #Collaboration #ProfessionalGrowth #Networking"
+      },
+      {
+        "slot": 8,
+        "status": "approved",
+        "approvalScope": "qa",
+        "image": "assets/testimonials/cv-08.jpeg",
+        "title": "Resume and LinkedIn support",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 2048,
+        "height": 441,
+        "text": "Thankyou so much, this is very comprehensive and helpful 🙏\n\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization.."
       }
     ]
   },

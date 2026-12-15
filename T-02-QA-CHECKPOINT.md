@@ -12,3 +12,6 @@ Source additive round-trip restores exact clean index; all nine insertion points
 
 ## CV Services increment · 15 December
 Owner approved all five ranked CV assets, in existing order. Originals visually reviewed and pre-existing pixel redactions retained. Original bytes copied unchanged; visual crop on slots 2 and 4 suppresses historic commercial material in normal and enlarged display, not a permanent pixel redaction. Full source bytes remain accessible in QA. No additional identities inferred. LinkedIn review retains former-colleague context and verified date. Five real items, fourteen remaining fixtures. Both QA routes use the same data and root-relative resolved asset URLs. Final navigation card uses concise two-line layout and opens a new tab. Browser and responsive acceptance pending; production unchanged.
+
+## Extended evidence feed · batch 1
+CV page-only additions: SS-TE-0082, SS-TE-0091 and SS-TE-0007. Originals visually checked; existing redactions preserved. Historical free resume help explicitly labelled, no paid-service or guaranteed outcome claim. Featured top five unchanged; 8 CV page items, 18 older page candidates remain for targeted eligibility review. No production changes. Browser verification pending.
