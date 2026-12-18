@@ -1,4 +1,4 @@
-/* T-02 QA: revised featured shortlist, targeted cleanup and owner-selected additional strategy feedback integrated. Publication clearance and browser acceptance pending. */
+/* T-02 QA: existing featured shortlist preserved; 26 owner-authorized screenshots added to gallery only. Publication clearance and batch browser acceptance pending. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -94,6 +94,45 @@ window.SS_TESTIMONIAL_QA = [
         "width": 1942,
         "height": 1848,
         "text": "Zoyeb, absolutely. Some of the insights you provided from the recruiters side were quite useful. Like removing the location, adapting the profile summary to showcase what recruiters would be looking for, whom to reach out to, how to find them, and that Google Boolean search approach, it was something we came across for the first time. Also, the data management sheet. Quite worth it. Thank you for that.\nWould definitely refer you to my network.\nFingers crossed. Let's see how soon now we have the job we are looking for."
+      },
+      {
+        "slot": 8,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-08.png",
+        "title": "Strategy guidance on positioning",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 2430,
+        "height": 1979,
+        "text": "Thank you, Zoyeb. It was a pleasure speaking with you as well. I genuinely appreciate your time, guidance and the valuable insights you shared during our conversation.\n\nI'll work on the two separate CVs, explore the opportunities and follow the structured approach we discussed. Your advice on positioning myself better and not underselling my experience is particularly valuable.\n\nIf I have any doubts or need any assistance while using the tools, I'll certainly reach out to you.\n\nThanks again for your encouragement and support. Looking forward to staying connected!"
+      },
+      {
+        "slot": 9,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-09.png",
+        "title": "Job search and LinkedIn guidance",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 1208,
+        "height": 1676,
+        "text": "Hi Zoyeb!\n\nYes, our call was helpful, especially in understanding how I can improve my LinkedIn profile and approach my job search. However, I couldn't get enough time to implement everything we discussed.\n\nI'm now looking to seriously work on my profile and explore better opportunities. I also came across your recent post about the voluntary service recall.\n\nI wanted to understand a few things:\n- What are your charges for resume building/customisation?\n- Do you also provide support with getting interviews or connecting with relevant recruiters and hiring managers? If yes, how does that service work and what are the charges?\n\nI'd genuinely like to understand how I can make the most of your services this time and work towards getting better opportunities."
+      },
+      {
+        "slot": 10,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-10.jpeg",
+        "title": "Job search call and profile support",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 1064,
+        "height": 2228,
+        "text": "Thankyou so much, this is very comprehensive and helpful 🙏\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization.."
       }
     ]
   },
@@ -406,6 +445,240 @@ window.SS_TESTIMONIAL_QA = [
         "image": "assets/testimonials/cv-25.jpeg",
         "width": 1901,
         "height": 1536
+      },
+      {
+        "slot": 26,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-26.png",
+        "title": "CV format and an interview in Canada",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 1080,
+        "height": 2311,
+        "text": "Hello Zoyeb, hope you are going well.\nI did not got any luck for interviews in Mumbai. But now i am back to Canada, did use the same format as the base for CV which you made and that helped to get interiew.\n\nStarting new job on Nov 16th.\n\nThanks\nHardik"
+      },
+      {
+        "slot": 27,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-27.png",
+        "title": "CV feedback on interview calls and reported joining",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2428,
+        "height": 1429,
+        "text": "Walekum assalam\nYes Alhamdulillah I got interview calls\nI have just joined the organisation and it was about 2 months only\nAnd this happened\nYes Alhamdulillah it worked"
+      },
+      {
+        "slot": 28,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-28.png",
+        "title": "Shortlisting and revised CV feedback",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2428,
+        "height": 1980,
+        "text": "Hello\nMy profile has been shortlisted & i have joined 1 offer wef 1st Sept\nThank u for my revised profile & CV\nYes. For my profile..."
+      },
+      {
+        "slot": 29,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-29.png",
+        "title": "CV interview feedback",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2426,
+        "height": 1976,
+        "text": "Hi Zoyeb,\nSorry for the late response.\n\nYes, it did land me a few interviews.\n\nBut lately I have been preparing for AI engineer role and I'll require your expertise again to prepare a CV geared towards that\nDo you also help people with behavioral interviews?"
+      },
+      {
+        "slot": 30,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-30.png",
+        "title": "CV help during notice period",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2443,
+        "height": 1979,
+        "text": "Hey zoyeb\nYes yes\nIt was great\nI am surving notice period now soo it did help me a lot\nYes I am on LinkedIn\nAnd I would surely write it\nJust could you please remind me on weekend\nI would do so"
+      },
+      {
+        "slot": 31,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-31.png",
+        "title": "CV calls and referral context",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 2434,
+        "height": 1974,
+        "text": "Hey Man, Thanks.\nI did change the job, was referred by my former boss\nI wasn’t actively looking then, wanted to start off on my own\nBut on the upside, i did get a lot of calls on the CV uploaded on Naukri for a brief time"
+      },
+      {
+        "slot": 32,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-32.png",
+        "title": "CV used for a network interview",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2430,
+        "height": 1978,
+        "text": "Hi Zoyeb\nHow are you\nI had been to an interview through a network where I had shared the cv you nade for me\nOkay thank you"
+      },
+      {
+        "slot": 33,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-33.png",
+        "title": "CV support during an ongoing search",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2422,
+        "height": 1983,
+        "text": "Hi ,yes\nYes, I am currently working as a Senior Operations Executive,  However, I’m also actively attending interviews for Business Analyst roles\nAnd yes, the CV you prepared for me has been helping me a lot."
+      },
+      {
+        "slot": 34,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-34.png",
+        "title": "Qualified CV feedback on calls",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 2432,
+        "height": 968,
+        "text": "Hello Zoyeb\nWell we can not say it helped too much but can't deny that yes I received a few calls which was not the case earlier"
+      },
+      {
+        "slot": 35,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-35.png",
+        "title": "CV feedback on calls",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 1080,
+        "height": 2318,
+        "text": "Suree !\nWe are still searching !\nThough i got lot of calls\nNot all\nIt did"
+      },
+      {
+        "slot": 36,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-36.png",
+        "title": "CV feedback on interview applications",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 1134,
+        "height": 1014,
+        "text": "Yes I had some interview after applying\nBut my wife has not applied yet\nShe will be applying from January"
+      },
+      {
+        "slot": 37,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-37.png",
+        "title": "CV feedback on two interview calls",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 1132,
+        "height": 1016,
+        "text": "Walekum assalam\nJiiii yeah I got Two interview calls\nYeah no offer yet"
+      },
+      {
+        "slot": 38,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-38.png",
+        "title": "CV feedback and reported joining",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2438,
+        "height": 1980,
+        "text": "yes\nThanks for the resume\nI received offer and joined also in new company"
+      },
+      {
+        "slot": 39,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-39.png",
+        "title": "CV interview feedback",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2430,
+        "height": 1986,
+        "text": "Hi\nYes it did\nThank you so much\nYes sure"
+      },
+      {
+        "slot": 40,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-40.png",
+        "title": "CV use and reported joining",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2433,
+        "height": 1982,
+        "text": "Walekum as Salam Zoyeb\nMy pleasure\nAnd I have joined today in Gurgaon\nYes\nThanks for the resume\nThank you\nTabhi I am recommending more people"
+      },
+      {
+        "slot": 41,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-41.jpeg",
+        "title": "Customized resume and reported job opportunity",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2048,
+        "height": 506,
+        "text": "Hey Zoyeb!\nMost welcome\nWanted to say thank you too! The resume you customized really helped, and I’ve landed a good job opportunity. Really appreciate your support and effort."
+      },
+      {
+        "slot": 42,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-10.jpeg",
+        "title": "Job search call and profile support",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 1064,
+        "height": 2228,
+        "text": "Thankyou so much, this is very comprehensive and helpful 🙏\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization.."
+      },
+      {
+        "slot": 43,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/cv-43.jpeg",
+        "title": "Positive feedback on delivered CV",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 633,
+        "height": 1536,
+        "text": "Mashaallah\nThanks a lot. This looks really great\nI'll recommend more people.. May Allah give you all the success"
       }
     ]
   },
@@ -439,6 +712,19 @@ window.SS_TESTIMONIAL_QA = [
         "height": 441,
         "text": "Thankyou so much, this is very comprehensive and helpful 🙏\n\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization..",
         "featured": true
+      },
+      {
+        "slot": 3,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/strategy-10.jpeg",
+        "title": "Job search call and profile support",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 1064,
+        "height": 2228,
+        "text": "Thankyou so much, this is very comprehensive and helpful 🙏\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization.."
       }
     ]
   },
@@ -517,6 +803,19 @@ window.SS_TESTIMONIAL_QA = [
         "width": 628,
         "height": 1536,
         "text": "Thanks for sharing\n\nThat was great!"
+      },
+      {
+        "slot": 4,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/magic-04.png",
+        "title": "Magic Links usage during an ongoing search",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 2432,
+        "height": 1980,
+        "text": "Hello sir I have been applying to quite a few companies using the magic links as well as my own Codex and OpenAi Mcps but I have not found much luck yet......"
       }
     ]
   },
@@ -611,6 +910,71 @@ window.SS_TESTIMONIAL_QA = [
         "width": 759,
         "height": 1536,
         "text": "Thank you...\n\nI really appreciate the quick guidance...\n🙏"
+      },
+      {
+        "slot": 5,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/interview-05.png",
+        "title": "Planned joining and guidance feedback",
+        "type": "Success story",
+        "source": "Customer message",
+        "width": 2428,
+        "height": 1888,
+        "text": "I went with Truein!\nJust wanted to share the good news with you\nReally appreciate your support throughout the process\nWill do!\nCan I come to you if I ever need Sales coaching? :P\nHahaha. Well, that’s alright.\nWe’ve all been motivated by it once. Thanks for the guidance anyway. I’m joining them in Pune next week."
+      },
+      {
+        "slot": 6,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/interview-06.jpeg",
+        "title": "Mock interview and reported next-round progression",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 800,
+        "height": 1777,
+        "text": "Hi, I wanted to share that today's interview went really well..all thanks to your for taking my mock. I studied a lot and was able to answer all questions very well..even they asked case studies which were similar to what we discussed so I was feeling super ready..and I got the mail that I have cleared for the next round and they also shared the test which I have to submit by Monday.\nJust wanted to thank you from the bottom of my heart for helping me reach the second round🫶🏻❤️\nI never felt so good giving an interview and it surely helped me in becoming more confident for future interviews.🌟"
+      },
+      {
+        "slot": 7,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/interview-07.jpeg",
+        "title": "Mock session and reported next-round progression",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 2048,
+        "height": 1524,
+        "text": "Oky thanks a lot🌟\nThankyou👍🏻\nThankyou🌟\nHi, I wanted to share with you that the interview went really well..I was able to answer all technical questions related to political economy and just transition and I have cleared for the next round🌟💗\nThankyou for taking my mock session! It really helped me a lot in preparing well for the interview🙏"
+      },
+      {
+        "slot": 8,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/interview-08.jpeg",
+        "title": "Reported first-round progression",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 2048,
+        "height": 1429,
+        "text": "Thanks..let's see how it goes..\nHey..can we keep the session for search briefing during weekend? I had a very hectic day and need some time to complete the excel you shared\nAlso, I cleared the first round of the interview held today. They really liked my application and want me to appear for offline test at their office\nall thanks to you guruji"
+      },
+      {
+        "slot": 9,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/interview-09.jpeg",
+        "title": "CV vetting and research support",
+        "type": "Testimonial",
+        "source": "Customer message",
+        "width": 2048,
+        "height": 1502,
+        "text": "Wow you really doing god's work🙏🙇🏻‍♀️\nThank you for this\nI'm glad I connected with u for CV vetting because I won't be able to do this alone!\nYes, will not waste your efforts"
       }
     ]
   },
