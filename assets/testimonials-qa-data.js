@@ -1,4 +1,4 @@
-/* T-02 QA: existing featured shortlist preserved; 26 owner-authorized screenshots added to gallery only. Publication clearance and batch browser acceptance pending. */
+/* Owner-approved QA evidence; production approval is separate. */
 window.SS_TESTIMONIAL_QA = [
   {
     "code": "01",
@@ -133,6 +133,19 @@ window.SS_TESTIMONIAL_QA = [
         "width": 1064,
         "height": 2228,
         "text": "Thankyou so much, this is very comprehensive and helpful 🙏\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization.."
+      },
+      {
+        "slot": 11,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0072.jpeg",
+        "title": "Appreciation for CV review and personalized search support",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 629,
+        "height": 1536,
+        "text": "Thank you so much Zoyeb\nReally appreciate this support"
       }
     ]
   },
@@ -679,6 +692,112 @@ window.SS_TESTIMONIAL_QA = [
         "width": 633,
         "height": 1536,
         "text": "Mashaallah\nThanks a lot. This looks really great\nI'll recommend more people.. May Allah give you all the success"
+      },
+      {
+        "slot": 44,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0047.png",
+        "title": "Recruiter callback after uploading revised CV",
+        "type": "Success story",
+        "source": "WhatsApp",
+        "width": 1280,
+        "height": 970,
+        "text": "I have uploaded on naukri the new resume and next day I got the call from recruiter\nAnd alhamdulillah 3 days may sab hogya\nAll rounds of interview and everything\nHave shared your number to few folks\nRecently only 2-3 din pehele"
+      },
+      {
+        "slot": 45,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0061.jpeg",
+        "title": "New role announcement and confirmation of rewritten CV use",
+        "type": "Success story",
+        "source": "LinkedIn post and comments",
+        "width": 1080,
+        "height": 2311,
+        "text": "[Post] Jai Chandiramani started a new position\nAdmin Manager at Sanjay Ghodawat International School\n[Zoyeb] Did you use any of the resumes I rewrote?\n[Customer] yes brother"
+      },
+      {
+        "slot": 46,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0062.jpeg",
+        "title": "Family referral and reported interview calls",
+        "type": "Success story",
+        "source": "WhatsApp",
+        "width": 712,
+        "height": 1536,
+        "text": "I really liked the quality of the CV you made for her. That's why I'd also like to get my CV prepared by you....\nI think, she received several interview calls....\nI think she has joined..."
+      },
+      {
+        "slot": 47,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0065.jpeg",
+        "title": "New role announcement and confirmation of enhanced CV use",
+        "type": "Success story",
+        "source": "LinkedIn post and comments",
+        "width": 1275,
+        "height": 1536,
+        "text": "[Post] Noman Galeria started a new position\nAssistant Manager at GEP Worldwide\n[Customer] yes thank you for the assistance, I have used the same cv that was enhanced by you. Thank you for the support ❤️"
+      },
+      {
+        "slot": 48,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0072.jpeg",
+        "title": "Appreciation for CV review and personalized search support",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 629,
+        "height": 1536,
+        "text": "Thank you so much Zoyeb\nReally appreciate this support"
+      },
+      {
+        "slot": 49,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0080.jpeg",
+        "title": "Reported joining and confirmation of CV use",
+        "type": "Success story",
+        "source": "WhatsApp",
+        "width": 669,
+        "height": 1536,
+        "text": "And I have joined today in Gurgaon\n[Zoyeb] Did you use the CV version I had created?\n[Customer] Yes\nThanks for the resume\nThank you\nTabhi I am recommending more people"
+      },
+      {
+        "slot": 50,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0095.png",
+        "title": "Six-month job search support and multiple offers",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "3 December 2026",
+        "width": 1906,
+        "height": 794,
+        "text": "Over six months, Zoyeb took on the heavy lifting of my job search while I worked full-time in consulting. He built my LinkedIn profile from scratch, mapped 340+ companies, added 1,000+ recruiter and hiring manager connections, sourced 400+ job links and submitted 140+ best-fit applications with customised CVs, ATS forms and outreach templates. He supported me through 25+ interview prep activities, mock calls and salary negotiations. I received multiple offers and cherry-picked the role I wanted."
+      },
+      {
+        "slot": 51,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0098.png",
+        "title": "CV improvement and reported new position",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "2 October 2026",
+        "width": 1928,
+        "height": 824,
+        "text": "I had a great experience working with Zoyeb. While many people apply to multiple jobs but struggle to get interview calls, Zoyeb helped me improve my CV, understand the job market and prepare effectively for interviews. His guidance eventually helped me secure a position with a very good company. He also provides CV correction, CV making and interview preparation services. I would definitely recommend his services to anyone looking for a job."
       }
     ]
   },
@@ -725,6 +844,20 @@ window.SS_TESTIMONIAL_QA = [
         "width": 1064,
         "height": 2228,
         "text": "Thankyou so much, this is very comprehensive and helpful 🙏\nThanks a lot to you for giving me a safe space to share everything I am struggling with in terms of job search and finding the right fit..I'm really glad I reached out to you for resume and linkedin optimization.."
+      },
+      {
+        "slot": 4,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0095.png",
+        "title": "Six-month job search support and multiple offers",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "3 December 2026",
+        "width": 1906,
+        "height": 794,
+        "text": "Over six months, Zoyeb took on the heavy lifting of my job search while I worked full-time in consulting. He built my LinkedIn profile from scratch, mapped 340+ companies, added 1,000+ recruiter and hiring manager connections, sourced 400+ job links and submitted 140+ best-fit applications with customised CVs, ATS forms and outreach templates. He supported me through 25+ interview prep activities, mock calls and salary negotiations. I received multiple offers and cherry-picked the role I wanted."
       }
     ]
   },
@@ -758,6 +891,46 @@ window.SS_TESTIMONIAL_QA = [
         "width": 2048,
         "height": 1510,
         "text": "Shortlisted some from the added ones\n\nWill do rest tomorrow\n\nThere are great links that you have added\n\nI will see all of them and add more in sheet"
+      },
+      {
+        "slot": 3,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0086.jpeg",
+        "title": "Positive feedback on added and hidden-market links",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 2011,
+        "height": 1536,
+        "text": "I will see all of them and add more in sheet\nKal krungi aaj sirf added links dekhe\nPar boht bdia h especially hidden vale\nKal aapko update krdungi add krke new\nOhh\nBoht amazing dhoonde h aapne\nNicee"
+      },
+      {
+        "slot": 4,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0087.jpeg",
+        "title": "Appreciation for shared links and search resources",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 1995,
+        "height": 1536,
+        "text": "Thank you for making this. I will update the sheet tonight\nSure, tomorrow is dedicated to it 👍🏻\nOh wow🤩 goldmine of knowledge"
+      },
+      {
+        "slot": 5,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0095.png",
+        "title": "Six-month job search support and multiple offers",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "3 December 2026",
+        "width": 1906,
+        "height": 794,
+        "text": "Over six months, Zoyeb took on the heavy lifting of my job search while I worked full-time in consulting. He built my LinkedIn profile from scratch, mapped 340+ companies, added 1,000+ recruiter and hiring manager connections, sourced 400+ job links and submitted 140+ best-fit applications with customised CVs, ATS forms and outreach templates. He supported me through 25+ interview prep activities, mock calls and salary negotiations. I received multiple offers and cherry-picked the role I wanted."
       }
     ]
   },
@@ -816,6 +989,117 @@ window.SS_TESTIMONIAL_QA = [
         "width": 2432,
         "height": 1980,
         "text": "Hello sir I have been applying to quite a few companies using the magic links as well as my own Codex and OpenAi Mcps but I have not found much luck yet......"
+      },
+      {
+        "slot": 5,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0072.jpeg",
+        "title": "Appreciation for CV review and personalized search support",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 629,
+        "height": 1536,
+        "text": "Thank you so much Zoyeb\nReally appreciate this support"
+      },
+      {
+        "slot": 6,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0076.jpeg",
+        "title": "Request for full Magic Links pack after sample",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 800,
+        "height": 1515,
+        "text": "That would be great\nThanks\nSure share it, and your buying link"
+      },
+      {
+        "slot": 7,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0077.jpeg",
+        "title": "Appreciation for personalized sample search link",
+        "type": "Testimonial",
+        "source": "LinkedIn messages",
+        "width": 646,
+        "height": 1536,
+        "text": "Hi Zoyeb, thank you for taking the time to create and share the personalized search link. I really appreciate it. I'll definitely use it during my job search. As for the paid services, I'll keep them in mind and will reach out if I decide to explore them later.\n\nThanks again!"
+      },
+      {
+        "slot": 8,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0086.jpeg",
+        "title": "Positive feedback on added and hidden-market links",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 2011,
+        "height": 1536,
+        "text": "I will see all of them and add more in sheet\nKal krungi aaj sirf added links dekhe\nPar boht bdia h especially hidden vale\nKal aapko update krdungi add krke new\nOhh\nBoht amazing dhoonde h aapne\nNicee"
+      },
+      {
+        "slot": 9,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0087.jpeg",
+        "title": "Appreciation for shared links and search resources",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 1995,
+        "height": 1536,
+        "text": "Thank you for making this. I will update the sheet tonight\nSure, tomorrow is dedicated to it 👍🏻\nOh wow🤩 goldmine of knowledge"
+      },
+      {
+        "slot": 10,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0095.png",
+        "title": "Six-month job search support and multiple offers",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "3 December 2026",
+        "width": 1906,
+        "height": 794,
+        "text": "Over six months, Zoyeb took on the heavy lifting of my job search while I worked full-time in consulting. He built my LinkedIn profile from scratch, mapped 340+ companies, added 1,000+ recruiter and hiring manager connections, sourced 400+ job links and submitted 140+ best-fit applications with customised CVs, ATS forms and outreach templates. He supported me through 25+ interview prep activities, mock calls and salary negotiations. I received multiple offers and cherry-picked the role I wanted."
+      }
+    ]
+  },
+  {
+    "code": "06",
+    "label": "Job Search Concierge",
+    "items": [
+      {
+        "slot": 1,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0086.jpeg",
+        "title": "Positive feedback on added and hidden-market links",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 2011,
+        "height": 1536,
+        "text": "I will see all of them and add more in sheet\nKal krungi aaj sirf added links dekhe\nPar boht bdia h especially hidden vale\nKal aapko update krdungi add krke new\nOhh\nBoht amazing dhoonde h aapne\nNicee"
+      },
+      {
+        "slot": 2,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0087.jpeg",
+        "title": "Appreciation for shared links and search resources",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 1995,
+        "height": 1536,
+        "text": "Thank you for making this. I will update the sheet tonight\nSure, tomorrow is dedicated to it 👍🏻\nOh wow🤩 goldmine of knowledge"
       }
     ]
   },
@@ -849,6 +1133,20 @@ window.SS_TESTIMONIAL_QA = [
         "width": 1280,
         "height": 1620,
         "text": "[Zoyeb, quoted in customer reply]\nI took 10 minutes to complete the application :-)\n\n[Customer]\nFor real!!!\n\nI saw it in my email\n\n[Private spreadsheet link omitted]\nThe spreadsheet is in my inbox i mean\n\nThanks man!\n\nHow can I reimburse this time you spent? I want to dive deeper and give you more money 😂😀\n\n[Zoyeb, subsequent clarification]\nAt least finish your application first. We will see when you get an interview."
+      },
+      {
+        "slot": 3,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0095.png",
+        "title": "Six-month job search support and multiple offers",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "3 December 2026",
+        "width": 1906,
+        "height": 794,
+        "text": "Over six months, Zoyeb took on the heavy lifting of my job search while I worked full-time in consulting. He built my LinkedIn profile from scratch, mapped 340+ companies, added 1,000+ recruiter and hiring manager connections, sourced 400+ job links and submitted 140+ best-fit applications with customised CVs, ATS forms and outreach templates. He supported me through 25+ interview prep activities, mock calls and salary negotiations. I received multiple offers and cherry-picked the role I wanted."
       }
     ]
   },
@@ -975,6 +1273,20 @@ window.SS_TESTIMONIAL_QA = [
         "width": 2048,
         "height": 1502,
         "text": "Wow you really doing god's work🙏🙇🏻‍♀️\nThank you for this\nI'm glad I connected with u for CV vetting because I won't be able to do this alone!\nYes, will not waste your efforts"
+      },
+      {
+        "slot": 10,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0095.png",
+        "title": "Six-month job search support and multiple offers",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "3 December 2026",
+        "width": 1906,
+        "height": 794,
+        "text": "Over six months, Zoyeb took on the heavy lifting of my job search while I worked full-time in consulting. He built my LinkedIn profile from scratch, mapped 340+ companies, added 1,000+ recruiter and hiring manager connections, sourced 400+ job links and submitted 140+ best-fit applications with customised CVs, ATS forms and outreach templates. He supported me through 25+ interview prep activities, mock calls and salary negotiations. I received multiple offers and cherry-picked the role I wanted."
       }
     ]
   },
@@ -1015,6 +1327,46 @@ window.SS_TESTIMONIAL_QA = [
         "height": 1518,
         "text": "I'm so glad I reached out to Zoyeb. I was working a demanding full-time consulting job and had very little time or energy left for a proper job search. Over six months, he took on the heavy lifting and turned an overwhelming process into something I could actually manage.\n\nLinkedIn and profile: He built my LinkedIn profile from scratch, down to guidance on the photo and banner, and repositioned it around the work I had actually done.\n\nMapping and connections: He mapped 340+ companies into a job-search ecosystem, subscribed to and followed them for job alerts, and added 1,000+ connections with recruiters and hiring managers in my field.\n\nJob Applications: He researched and added 400+ job links, and sent 140+ best-fit applications on my behalf. Each one had a customised CV, complete ATS form filling, and email and LinkedIn templates for the relevant hiring panel. This alone saved me countless evenings and weekends.\n\nInterview preparation: Across 25+ preparation activities, he researched every company, its interviewers, industry, competitors and products, and prepared a detailed workbook for each round, right up to advanced rounds. His mock calls and live answer-script practice taught me how to deliver my answers with confidence. Even when the domain was new to me, I walked in feeling ready.\n\nNegotiation and offers: He guided me through salary conversations and helped me think through offers clearly, so I could choose based on what I actually wanted.\n\nThanks to his work, I cleared multiple rounds and finally landed multiple offers and cherry picked the role I wanted.\n\nWhat I value most is that he treated my search as seriously as I did. He kept things moving even on weeks when I had nothing left to give. I couldn't have reached where I am today without his help and guidance, and I'm genuinely grateful.",
         "featured": true
+      },
+      {
+        "slot": 2,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0086.jpeg",
+        "title": "Positive feedback on added and hidden-market links",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 2011,
+        "height": 1536,
+        "text": "I will see all of them and add more in sheet\nKal krungi aaj sirf added links dekhe\nPar boht bdia h especially hidden vale\nKal aapko update krdungi add krke new\nOhh\nBoht amazing dhoonde h aapne\nNicee"
+      },
+      {
+        "slot": 3,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0087.jpeg",
+        "title": "Appreciation for shared links and search resources",
+        "type": "Testimonial",
+        "source": "WhatsApp",
+        "width": 1995,
+        "height": 1536,
+        "text": "Thank you for making this. I will update the sheet tonight\nSure, tomorrow is dedicated to it 👍🏻\nOh wow🤩 goldmine of knowledge"
+      },
+      {
+        "slot": 4,
+        "status": "approved",
+        "approvalScope": "qa",
+        "featured": false,
+        "image": "assets/testimonials/ss-as-0095.png",
+        "title": "Six-month job search support and multiple offers",
+        "type": "Success story",
+        "source": "LinkedIn service review",
+        "date": "3 December 2026",
+        "width": 1906,
+        "height": 794,
+        "text": "Over six months, Zoyeb took on the heavy lifting of my job search while I worked full-time in consulting. He built my LinkedIn profile from scratch, mapped 340+ companies, added 1,000+ recruiter and hiring manager connections, sourced 400+ job links and submitted 140+ best-fit applications with customised CVs, ATS forms and outreach templates. He supported me through 25+ interview prep activities, mock calls and salary negotiations. I received multiple offers and cherry-picked the role I wanted."
       }
     ]
   }
