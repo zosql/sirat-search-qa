@@ -1,0 +1,59 @@
+[
+  {
+    "id": "qa-long",
+    "slug": "qa-long-article",
+    "title": "A structured search starts with a clear decision",
+    "summary": "Synthetic long-form fixture for testing editorial readability, headings, tables and links.",
+    "theme": "Job search strategy",
+    "tags": [
+      "search",
+      "strategy",
+      "fixture"
+    ],
+    "published": "2026-12-20",
+    "modified": "2026-12-20",
+    "pin": 1,
+    "body": "<p>This is synthetic QA copy, not an article for publication. A clear scope makes a search easier to evaluate.</p><h2>Choose a target</h2><p>Define the role family, location and constraints before working on individual applications.</p><h2>Compare the next steps</h2><table><caption>Illustrative workflow</caption><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">Output</th></tr></thead><tbody><tr><td>Prepare</td><td>Search brief</td></tr><tr><td>Discover</td><td>Opportunity list</td></tr></tbody></table><h2>Review your evidence</h2><p>Track what changed and what remains unknown.</p><blockquote>Use a clear process and record the result.</blockquote><ul><li>Clarify the target.</li><li>Review results.</li><li>Adjust the next action.</li></ul>",
+    "cta": "01",
+    "status": "qa_fixture"
+  },
+  {
+    "id": "qa-short",
+    "slug": "qa-short-post",
+    "title": "A short note on clear communication",
+    "summary": "A text-only fixture with no hero image, for checking the compact reading experience.",
+    "theme": "Trust and dignity",
+    "tags": [
+      "communication",
+      "fixture"
+    ],
+    "published": "2026-12-19",
+    "modified": "2026-12-19",
+    "body": "<p>This is synthetic QA copy. A precise sentence can make a decision clearer.</p><p>Begin with the information a reader needs, then explain the next action.</p>",
+    "cta": "free",
+    "status": "qa_fixture"
+  },
+  {
+    "id": "qa-visual",
+    "slug": "qa-visual-post",
+    "title": "A visual guide to reviewing your search",
+    "summary": "An image-led fixture to test optional hero rendering and responsive media.",
+    "theme": "Job search strategy",
+    "tags": [
+      "visual",
+      "fixture"
+    ],
+    "published": "2026-12-18",
+    "modified": "2026-12-20",
+    "original_date": "2026-12-01",
+    "body": "<p>This synthetic QA article uses a sample graphic to demonstrate image placement.</p><h2>Review the sequence</h2><p>Define a goal, collect observations and choose the next step.</p>",
+    "cta": "05",
+    "status": "qa_fixture",
+    "hero": {
+      "src": "assets/qa-visual/sample.png",
+      "alt": "Synthetic geometric test image with three labelled stages",
+      "width": 960,
+      "height": 540
+    }
+  }
+]
