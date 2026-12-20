@@ -3,3 +3,6 @@
 /* Reader-facing deterrents only: no content obfuscation or security claims. */
 .copyright-note{font-size:.85rem;color:var(--soft);border-top:1px solid var(--line);padding-top:1rem;margin-top:2rem}
 @media print{body>*{display:none!important}body::after{content:"Printing is disabled for this publication. Visit the original article online.";display:block;color:#142924;font:12pt Georgia,serif;margin:1cm}}
+
+#blog-consent{position:fixed;bottom:1rem;right:1rem;z-index:30;background:var(--paper);color:var(--ink);padding:1rem;border:1px solid var(--line);border-radius:var(--radius-card);max-width:min(28rem,calc(100% - 2rem));box-shadow:0 4px 24px #10292322}
+#blog-consent p{margin:0 0 .75rem}#blog-allow{background:var(--green);color:white}footer button{background:var(--paper);color:var(--ink)}.card h2,.reading h1{overflow-wrap:anywhere}.article-body pre{max-width:100%;overflow:auto}
