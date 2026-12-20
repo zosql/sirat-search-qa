@@ -1,0 +1,17 @@
+# CANDIDATE ONLY. Merge into the verified host-root robots.txt, not /blog/robots.txt.
+# Sirat Search blog only; preserve existing groups, rules and sitemap directives.
+# User-authorized no-training preference; search and citation agents remain eligible.
+User-agent: GPTBot
+Disallow: /reverse-recruiting-services/blog/
+
+User-agent: ClaudeBot
+Disallow: /reverse-recruiting-services/blog/
+
+User-agent: Google-Extended
+Disallow: /reverse-recruiting-services/blog/
+
+User-agent: CCBot
+Disallow: /reverse-recruiting-services/blog/
+
+# No disallows for OAI-SearchBot, Claude-SearchBot, Googlebot or PerplexityBot.
+# Existing site rules must be audited before merge. Not a technical access barrier.

@@ -68,6 +68,10 @@ def validate(items,root,qa):
   if not isinstance(a['tags'],list) or not all(isinstance(t,str) and t.strip() for t in a['tags']):raise ValueError('Invalid tags')
   if date(a['modified'])<date(a['published']):raise ValueError('Invalid revision date')
   if a.get('original_date') and date(a['original_date'])>date(a['published']):raise ValueError('Invalid original date')
+  if bool(a.get('original_date'))!=bool(a.get('original_link')):raise ValueError('Original publication requires both verified date and public link')
+  if a.get('original_link'):
+   if not a['original_link'].startswith('https://'):raise ValueError('Original publication needs full HTTPS URL')
+   safe_link(a['original_link'])
   if a['cta'] not in SERVICES and a['cta']!='free':raise ValueError('Bad CTA code')
   if a.get('hero'):
    h=a['hero'];asset_path(h['src'])
@@ -89,17 +93,20 @@ def build(inp,out,qa=True):
  root=inp.parent;items=validate(json.loads(inp.read_text()),root,qa);base=QA if qa else BASE;blog=base+'blog/'
  for a in items:
   canonical=blog+a['slug']+'/';h=a.get('hero');src=blog+h['src'] if h else None
-  schema={'@context':'https://schema.org','@type':'BlogPosting','headline':a['title'],'description':a['summary'],'author':{'@type':'Person','name':'Zoyeb Batliwala'},'publisher':{'@type':'Organization','@id':BASE+'#organization','name':'Sirat Search'},'datePublished':a['published'],'dateModified':a['modified'],'mainEntityOfPage':canonical,'articleSection':a['theme'],'keywords':a['tags']}
+  schema={'@context':'https://schema.org','@type':'BlogPosting','headline':a['title'],'description':a['summary'],'author':{'@type':'Person','name':'Zoyeb Batliwala'},'publisher':{'@type':'Organization','@id':BASE+'#organization','name':'Sirat Search'},'datePublished':a.get('original_date') or a['published'],'dateModified':a['modified'],'mainEntityOfPage':canonical,'articleSection':a['theme'],'keywords':a['tags']}
   if src:schema['image']=src
+  if a.get('original_link'):schema['isBasedOn']=a['original_link']
   schema['breadcrumb']={'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':1,'name':'Sirat Search','item':base},{'@type':'ListItem','position':2,'name':'Blog','item':blog},{'@type':'ListItem','position':3,'name':a['title'],'item':canonical}]}
   dest=FREE if a['cta']=='free' else '../..'+'/'+SERVICES[a['cta']]
   label='Explore free job discovery' if a['cta']=='free' else 'Explore relevant Sirat Search services'
-  dates=f'<time datetime="{a["published"]}">{a["published"]}</time>'
-  if a.get('original_date'):dates+=' · Originally published '+esc(a['original_date'])
+  first=a.get('original_date') or a['published']
+  first_time=f'<time datetime="{esc(first)}">{esc(first)}</time>'
+  dates='First published '+(f'<a href="{esc(a["original_link"])}" rel="noopener">{first_time}</a>' if a.get('original_link') else first_time)
+  if a.get('original_link'):dates+=' · <a href="'+esc(a['original_link'])+'">Original publication</a>'
   if a['modified']!=a['published']:dates+=' · Updated '+esc(a['modified'])
   related=[x for x in items if x!=a];related.sort(key=lambda x:x['theme']!=a['theme'])
   related_html=''.join(f'<li><a href="../{esc(x["slug"])}/">{esc(x["title"])}</a></li>' for x in related[:3])
-  body=f'<main id="main"><article class="reading"><nav aria-label="Breadcrumb"><a href="../">Blog</a> / {esc(a["theme"])}</nav><p class="kicker">{esc(a["theme"])}</p><h1>{esc(a["title"])}</h1><p class="dek">{esc(a["summary"])}</p><p class="byline">Zoyeb Batliwala · {dates}</p>{hero(a,"../","hero-image")}<div class="article-body">{a["html"]}</div><aside class="cta"><h2>Next step</h2><a class="button" href="{esc(dest)}">{label}</a><p><a href="{FREE}">Start with free job discovery</a></p></aside><button class="copy" type="button" hidden>Copy article link</button><p class="status" role="status"></p><section><h2>Related articles</h2><ul>{related_html}</ul></section></article></main><script src="../blog.js" defer></script>'
+  body=f'<main id="main"><article class="reading"><nav aria-label="Breadcrumb"><a href="../">Blog</a> / {esc(a["theme"])}</nav><p class="kicker">{esc(a["theme"])}</p><h1>{esc(a["title"])}</h1><p class="dek">{esc(a["summary"])}</p><p class="byline">Zoyeb Batliwala · {dates}</p>{hero(a,"../","hero-image")}<div class="article-body">{a["html"]}</div><p class="copyright-note" id="rights">© Zoyeb Batliwala · All rights reserved. AI model training is not permitted. Search, retrieval and attributed citations are permitted.</p><aside class="cta"><h2>Next step</h2><a class="button" href="{esc(dest)}">{label}</a><p><a href="{FREE}">Start with free job discovery</a></p></aside><button class="copy" type="button" hidden>Copy link for citation</button><p class="status" role="status"></p><section><h2>Related articles</h2><ul>{related_html}</ul></section></article></main><script src="../blog.js" defer></script>'
   write(out/a['slug']/'index.html',shell(a['title'],a['summary'],canonical,'../',body,qa,schema,src))
  themes=sorted({a['theme'] for a in items});dates=sorted({(a.get('original_date') or a['published'])[:7] for a in items},reverse=True)
  def opts(values):return ''.join(f'<option value="{esc(t)}">{esc(t)}</option>' for t in values)
@@ -107,7 +114,7 @@ def build(inp,out,qa=True):
  write(out/'index.html',shell('The Recruitment Philosopher','Perspectives on job discovery, recruitment, and work.',blog,'',body,qa,{'@context':'https://schema.org','@type':'Blog','name':'The Recruitment Philosopher','url':blog}))
  public=[{k:a[k] for k in ('id','slug','title','summary','theme','tags','published','modified','text')} for a in items]
  write(out/'search-index.json',json.dumps(public,ensure_ascii=False))
- feed=''.join(f'<item><title>{xml(a["title"])}</title><link>{blog}{a["slug"]}/</link><guid>{blog}{a["slug"]}/</guid><description>{xml(a["summary"])}</description><pubDate>{date(a["published"]).strftime("%a, %d %b %Y")} 00:00:00 GMT</pubDate></item>' for a in items)
+ feed=''.join(f'<item><title>{xml(a["title"])}</title><link>{blog}{a["slug"]}/</link><guid>{blog}{a["slug"]}/</guid><description>{xml(a["summary"])}</description><pubDate>{date(a.get("original_date") or a["published"]).strftime("%a, %d %b %Y")} 00:00:00 GMT</pubDate></item>' for a in items)
  write(out/'feed.xml',f'<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>The Recruitment Philosopher</title><link>{blog}</link><description>Sirat Search articles</description>{feed}</channel></rss>')
  if not qa:
   urls=[BASE,BASE+'testimonials/',blog]+[blog+a['slug']+'/' for a in items]

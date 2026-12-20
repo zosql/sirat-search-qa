@@ -16,3 +16,9 @@ Local Python validation passed six negative cases (duplicate slug, unsafe link, 
  
 ## Rollback
 Revert the isolated QA commit or remove the added blog and blog-build paths. No existing production file altered.
+
+## Owner decisions after milestone 1
+Direct Publish is the owner's editorial approval: no mandatory preview or second click after initial platform release approval. Run automatic fail-closed validation and retain last known good on error. Private Google Docs integration is still not connected.
+Manual first-publication date + original HTTPS link are paired fields; first date drives displayed date, archive, structured datePublished and RSS. Website publication remains separate operational metadata. No PDF or DOCX downloads. Browser-copy deterrent on reading surface, print stylesheet suppresses blog page content, citation link copying retained. Native public HTML and search index remain discoverable; these controls cannot prevent source viewing, scraping, screenshots or repository copies.
+Rights notice: permission withheld for AI training, search and attributed citation permitted. robots-root-candidate.txt is not active; must merge at host root, not a project subdirectory. Host root repo lookup returned 404; no root change made. Google-Extended also limits grounding outside Google Search. No legal guarantee.
+Static checks passed original-date/link validation, invalid URI rejection, schema and RSS dates, no download controls and print CSS presence. Browser interaction and live deployment still unverified.
