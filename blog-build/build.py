@@ -83,7 +83,7 @@ def validate(items,root,qa):
   s=Sanitizer(root);s.feed(a['body']);a['html'],a['text']=s.finish()
  return sorted(items,key=lambda a:(0 if a.get('pin') else 1,a.get('pin') or 0,-date(a.get('original_date') or a['published']).toordinal(),a['slug']))
 def header(prefix,qa):
- return f'<a class="skip" href="#main">Skip to content</a><header><nav aria-label="Main navigation"><a class="brand" href="{prefix}../">Sirat Search</a><a href="{prefix}../">Services</a><a aria-current="page" href="{prefix}">Blog</a><a href="{FREE}">Free job search</a></nav></header>'+('<div class="qa">QA preview · Synthetic test content · Not for publication</div>' if qa else '')
+ return f'<a class="skip" href="#main">Skip to content</a><header><nav aria-label="Main navigation"><a class="brand" href="{prefix or "./"}">Sirat Search</a><a href="{prefix}../">Services</a><a aria-current="page" href="{prefix}">Blog</a><a href="{FREE}">Free job search</a></nav></header>'+('<div class="qa">QA preview · Synthetic test content · Not for publication</div>' if qa else '')
 def shell(title,summary,url,prefix,body,qa,schema,hero=None):
  mode='qa' if qa else 'production'
  identity=f'data-mode="{mode}" data-article="{esc(url.rstrip("/").split("/")[-1] if schema.get("@type")=="BlogPosting" else "")}" data-topic="{esc(schema.get("articleSection",""))}"'
